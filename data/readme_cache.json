@@ -1,7 +1,7 @@
 {
   "029danio/fly": {
-    "excerpt": "机场推荐 2026：稳定高速翻墙机场 / VPN 推荐（每月更新） 内容最后更新：2026年12月5日｜本页每月更新，榜单内均为国内实测可用的翻墙机场节点，采用 Shadowsocks / V2Ray / Trojan 等协议，稳定高速。 快速结论：2026 年机场推荐怎么选？ 要性价比，追剧 + AI 全都要：选 超实惠机场，年付低至 5.25 元/月，还送 Emby 全网影视会员。 要稳定，做外贸或长期备用：选 狗狗加速VPN，注册送 3 天免费，高速专线。 要便宜，流量不限时慢慢用：选 飞鸟云机场，10 元/月起，不限时套餐流量用完才停。 要速度，专线直连：选 蜂群cheap，直连原生双线路，千兆下行。 要专线，流量不限时慢慢用：选 扬帆云机场，19.99 元/月起，IEPL 专线+不限时流量包，流量用完才停。 目录：机场推荐榜 · 超实惠机场 · 狗狗加速VPN · 飞鸟云机场 · 蜂群cheap · 扬帆云机场 · 机场选购指南 · 常见问题 · 客户端下载 机场推荐榜（2026年12月） 排名 机场 线路与协议 解锁能力 适合人群 官网直达 🥇 超实惠机场 高质量线路，晚高峰 8K 秒开 Netflix / Disney+ / TikTok / ChatGPT / DeepSeek 追剧、AI 工具、主力机场 立即前往 🥈 狗狗加速VPN 高速专线，Hysteria2 协议 流媒体、ChatGPT 外贸、长期备用 立即前往 🥉 飞鸟云机场 节点多、线路多，三年老牌 ChatGPT / Netflix / TikTok / Telegram 备用机场、高性价比…",
-    "pushed_at": "2026-12-05T13:51:15Z",
+    "excerpt": "机场推荐 2026：稳定高速翻墙机场 / VPN 推荐（每月更新） 内容最后更新：2026年12月8日｜本页每月更新，榜单内均为国内实测可用的翻墙机场节点，采用 Shadowsocks / V2Ray / Trojan 等协议，稳定高速。 快速结论：2026 年机场推荐怎么选？ 要性价比，追剧 + AI 全都要：选 超实惠机场，年付低至 5.25 元/月，还送 Emby 全网影视会员。 要稳定，做外贸或长期备用：选 狗狗加速VPN，注册送 3 天免费，高速专线。 要便宜，流量不限时慢慢用：选 飞鸟云机场，10 元/月起，不限时套餐流量用完才停。 要速度，专线直连：选 蜂群cheap，直连原生双线路，千兆下行。 要专线，流量不限时慢慢用：选 扬帆云机场，19.99 元/月起，IEPL 专线+不限时流量包，流量用完才停。 目录：机场推荐榜 · 超实惠机场 · 狗狗加速VPN · 飞鸟云机场 · 蜂群cheap · 扬帆云机场 · 机场选购指南 · 常见问题 · 客户端下载 机场推荐榜（2026年12月） 排名 机场 线路与协议 解锁能力 适合人群 官网直达 🥇 超实惠机场 高质量线路，晚高峰 8K 秒开 Netflix / Disney+ / TikTok / ChatGPT / DeepSeek 追剧、AI 工具、主力机场 立即前往 🥈 狗狗加速VPN 高速专线，Hysteria2 协议 流媒体、ChatGPT 外贸、长期备用 立即前往 🥉 飞鸟云机场 节点多、线路多，三年老牌 ChatGPT / Netflix / TikTok / Telegram 备用机场、高性价比…",
+    "pushed_at": "2026-12-08T14:46:38Z",
     "v": 2
   },
   "521xueweihan/HelloGitHub": {
@@ -45,8 +45,8 @@
     "v": 2
   },
   "HKUDS/Vibe-Trading": {
-    "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting · 3 Algorithmic Trading · 4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 📰 News 2026-12-07 🧹 Leaner skill catalog and a dependency security refresh — Four overlapping skills are merged into the skill that covers the same ground (earnings-forecast → earnings-revision, macro-analysis → global-macro, perp-funding-basis → crypto-derivatives, sec-edgar…",
-    "pushed_at": "2026-12-07T10:58:33Z",
+    "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting · 3 Algorithmic Trading · 4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 📰 News 2026-12-09 🧠 Memory rebuilt around your rules and investment theses — Cross-session memory is now plain files under ~/.vibe-trading/memory/. USER.md holds your profile and rules, which the agent reads but never edits. Notes record the session and the tools that…",
+    "pushed_at": "2026-12-09T12:18:30Z",
     "v": 2
   },
   "Ixiaohuihuihui/Tiny-Defect-Detection-for-PCB": {
@@ -96,12 +96,12 @@
   },
   "MisaZhu/ewokos": {
     "excerpt": "EwokOS Language: English 中文 EwokOS is a lightweight microkernel operating system built for edge computing in the AI era, adapted to a wide range of platforms: QEMU, Raspberry Pi families, x86, RISC-V, Qualcomm 8gen3, NVIDIA Jetson Orin Nano, handhelds, and more. EwokOS is not a fork or modification of Linux or any other existing OS — the kernel, user-space services, GUI/window system, and native C library (libewoksys) are all written from scratch for this project; only portable third-party libraries (zlib, wolfssl, FreeType, etc.) and the cross-toolchain runtime are bundled on top. The project combines a small kernel with a large user-space stack — core services, storage, graphics, an…",
-    "pushed_at": "2026-12-08T12:38:18Z",
+    "pushed_at": "2026-12-09T14:51:10Z",
     "v": 2
   },
   "MorvanZhou/agentup": {
-    "excerpt": "AgentUp Use AI the way you use WhatsApp. A local-first multi-agent desktop IM — add assistants like friends. Download · Website · Your AI Assistants — use AI the way you use WhatsApp. AgentUp is an open-source desktop app for multi-agent collaboration. Study, write, look things up, plan a trip — each assistant handles one kind of job; when the ask spans topics, it brings in another helper. Add assistants to your contacts like friends One assistant, one kind of chat. No mixing. It can read files on your computer and save results there After installing to Applications, run this once in Terminal so macOS will open the app: What AgentUp is (and isn’t) Coding tools manage the workbench. AgentUp…",
-    "pushed_at": "2026-12-02T17:54:34Z",
+    "excerpt": "AgentUp Use AI the way you use WhatsApp. An AI team for your problems — each with their own craft. Download · Website · Core pillars AI group chat Lead + specialists, one thread for the whole job Local CLI or API Cursor / Claude Code / Codex or a key — switch in chat Phone remote Desktop runs it; phone sends, approves, reads Browser + PC Real browser & apps; every move as a screenshot card Add assistants Add specialists like friends. No setup maze. When they improve, your side updates too. The right helper for each job Add once, come back anytime Ready to chat when you find them AI group chat Drop the goal into a team chat. Your lead pulls product, design, frontend, and AppDev — each owns a…",
+    "pushed_at": "2026-12-09T14:29:55Z",
     "v": 2
   },
   "NJUWallSpider/IECourseGuide": {
@@ -116,7 +116,7 @@
   },
   "OpenByteInc/QuantDinger": {
     "excerpt": "QuantDinger — Open-Source AI Quant Research Platform Turn a market idea into a strategy you can test and run. Research with AI → Build in Python → Backtest → Paper trade → Go live Open Byte Inc. English · 简体中文 · 繁體中文 · 日本語 · Deutsch · Français · Tiếng Việt Try QuantDinger · Watch the demo · Quick install Browse the source code on GitHub Sponsors Atlas Cloud AI inference sponsor Amazon Web Services Cloud infrastructure sponsor OpenAI Open-source development tooling sponsor NVIDIA Inception Quick start · Overview · Product tour · AI agents and MCP · Documentation · Community and support · Architecture Quick start If you are unsure whether to choose Windows, Linux/macOS, a cloud server, SaaS…",
-    "pushed_at": "2026-12-08T11:16:41Z",
+    "pushed_at": "2026-12-09T05:05:16Z",
     "v": 2
   },
   "RahulShagri/Interactive-Assembly-Line-Balancer": {
@@ -131,7 +131,7 @@
   },
   "SmilingWayne/me": {
     "excerpt": "笑笑的网站 xiaoxiao's website 🇨🇳你好！🇬🇧Hello! 🇫🇷Bonjour! 🇪🇸Hola! 🇷🇺привет! 🇸🇦 مرحباً My name is \"xiaoxiao\" (“笑笑”, Pronounced as \"/ɕjɑʊ˥˩/ /ɕjɑʊ˥˩/\" in IPA. In Mandarin It means \"Smile! 😊\"). You can call me \"Wayne / Winnie\". Welcome to my personal website! Glad to meet you here in cyber world! Hope you also like this place! Feel free to drop by for a cup of coffee ☕️~ Initially, it was built for reading notes and knowledge sharing. Later it evolved into a diversified personal website. Now you can find not only aforementioned contents but self-learning notes, personal thoughts, site-building guidelines and so on. Features, contents update log and bug-fix records can be found in Issues of the repo…",
-    "pushed_at": "2026-11-29T12:55:16Z",
+    "pushed_at": "2026-12-08T17:58:20Z",
     "v": 2
   },
   "SoYuCry/awesome-quant-interview": {
@@ -166,12 +166,12 @@
   },
   "Yuan1z0825/nature-skills": {
     "excerpt": "在线网站 · 立即安装 · 快速开始 · 技能索引 · 其他安装 · 贡献方式 · English Nature Skills 网页版：内置 Nature Polishing（论文润色）与 Nature Figure（科研绘图）核心功能，访问地址 nature-skills 面向全球 AI 学者收录可复用科研技能，强调真实问题解决、可验证工作流与可直接使用的科研产物。 1. 项目发起人与运营信息 1.1 创始人介绍 1.2 自营 GPT / Claude 代充与成品号 1.3 知识星球 1.4 商务合作 2. Skills 主要开发者 3. 项目理念与社区 4. 快速开始 5. 安装 5.1 npx skills 安装方式 5.2 Claude Code 安装方式 5.3 Codex 安装方式 5.4 Chatbox 安装与使用 5.5 其他 Agent 场景 6. 技能索引 7. 贡献与开发 8. Star 历史 项目发起人与运营信息 1.1 创始人介绍 大家好，我是 nature-skills 的创立者袁一哲。感谢大家持续关注本项目。我们在抖音更新了许多视频教程，大家可以根据名称检索查看，希望能够真正帮助到科研工作。目前正在寻找工作，欢迎添加下方二维码与我取得联系。 1.2 自营 GPT / Claude 代充与成品号 严格筛选渠道商，提供完全正规的充值渠道与服务。欢迎访问 Nature AI 充值卡网（已上线plus一年代充，Pro5x，20x等等）： Nature AI 充值卡网 扫码添加微信客服 1.3 知识星球 知识星球名称：Nature Skills…",
-    "pushed_at": "2026-12-08T08:38:39Z",
+    "pushed_at": "2026-12-09T11:31:40Z",
     "v": 2
   },
   "ZhuLinsen/daily_stock_analysis": {
     "excerpt": "📈 股票智能分析系统 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 产品预览 · 功能特性 · 快速开始 · 推送效果 · 文档中心 · 完整指南 简体中文 English 繁體中文 [!TIP] 🔎 不知道选哪只股？ 开源选股 AlphaSift 每日选股+策略跟踪 → 免安装在线看今日选股 💖 赞助商 (Sponsors) 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型，支持大陆正规商务合作。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障 ；单笔充值 US$20 解锁 GPT 0.015x ， US$50 解锁 Claude 0.03x 。 专属链接注册 100+ 模型 $5 包月，Claude 1.9 折、GPT 0.9 折、DeepSeek 5.8 折，首充立减 20%。 专属链接注册 🖥️ 产品预览 点击动图查看完整演示 ✨ 功能特性 能力 覆盖内容 AI 决策报告 核心结论、评分、趋势、买卖点位、风险警报、催化因素、操作检查清单 多市场数据聚合 覆盖 A股、港股、美股、日股、韩股、台股、澳股（ASX）和 ETF，支持行情、K 线、技术指标、新闻、公告、基本面与报告辅助数据；不同市场的数据源和能力边界见 市场支持边界 Web / 桌面工作台…",
-    "pushed_at": "2026-12-07T15:55:33Z",
+    "pushed_at": "2026-12-09T14:53:40Z",
     "v": 2
   },
   "aa1143/NamiGPT": {
@@ -241,12 +241,12 @@
   },
   "eternity4719/HowToLiveBetter": {
     "excerpt": "高性价比人生指南 讲怎么活得久、怎么少生病，出了意外怎么救。讲怎么少花冤枉钱，哪些事会让人被骗、摊上官司。讲没工作没钱时能去领什么，开店、开公司、做网站要办什么手续。也讲恋爱结婚生孩子、出国和学手艺。法律、医保、社保这些制度上的内容，按中国大陆的现行规定写。 785 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引期刊论文和官方文件，少数官方不公开的案件引署名的原创新闻报道并附网页存档。 不用全做：这是一份备选单，不是任务清单——挑走一两条就算数，作者自己也没做到其中大部分。 书里的内容可能过时，也可能有错。不少政策各地执行不一样。真去办事、看病、打官司时，以当地部门、医生和律师的说法为准。发现写错了，欢迎提 issue。 电子书平台上的官方版本由果麦文化独家出品，2026 年 10 月上架，其他版本都不是官方的。本页的网页版、EPUB、PDF 照旧免费，更新也最快。 打开在线检索页 · 让 AI 照书回答（skill） AI 助手 skill 支持 Claude Code 和 Codex。装上后直接问「替朋友担保签不签」，它先查书里的条目再回答，并注明出自第几节第几条。 下载 PDF · EPUB · 离线单文件（HTML） · Anki 牌组 查阅 目录 · 术语表 · 核实记录 自查 生活自查：回答几十道是否题，看看书里哪些事你还没做到、先做哪几件 长文 结婚划不划算 · 家庭应急装备清单 · 遇到陌生人出事该不该停 · 做平台要办哪些证 · 生物钟和夜班 · 被裁了之后先做什么 · 孩子出生前后要办的事 · 刚确诊慢性病之后 · 换工作、换城市之前 交流 QQ…",
-    "pushed_at": "2026-11-30T10:03:38Z",
+    "pushed_at": "2026-12-09T02:16:22Z",
     "v": 2
   },
   "f/prompts.chat": {
     "excerpt": "prompts.chat The world's largest open-source prompt library for AI Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more formerly known as Awesome ChatGPT Prompts 🌐 Browse Prompts • 📖 Read the Book • 📄 View on GitHub • 🚀 Self-Host 🏆 Featured in Forbes · 🎓 Referenced by Harvard , Columbia · 📄 40+ academic citations · ❤️ Most liked dataset on Hugging Face ⭐ 143k+ GitHub stars · 🏅 GitHub Staff Pick · 🚀 First prompt library (Dec 2022) Loved by AI pioneers: Greg Brockman (OpenAI Co-Founder) · Wojciech Zaremba (OpenAI Co-Founder) · Clement Delangue (Hugging Face CEO) · Thomas Dohmke (Former GitHub CEO) What is this? A curated collection of prompts for AI chat models. Originally created for…",
-    "pushed_at": "2026-12-08T07:19:57Z",
+    "pushed_at": "2026-12-09T09:40:37Z",
     "v": 2
   },
   "feiniaoyun/feiniaoyun": {
@@ -255,8 +255,8 @@
     "v": 2
   },
   "fengyiqicoder/awesome-fable-5.2": {
-    "excerpt": "Things people built with Claude Fable 5.2 that you can actually open and play English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Français · Deutsch · Русский 🌐 Browse on the web: fablelist.000ooo.ooo (searchable, a page for every work) 🔗 Sister list: Awesome Opus 5.5 · opuslist.000ooo.ooo — things built with Claude Opus 5.5 301 live works and 173 video demos built with Claude Fable 5.2, every link checked 2026-12-08. Updated daily; a ⭐ keeps it coming. 📑 Contents ⭐ Most Loved · 🆕 Recent · 🎮 Games 144 · 🌍 3D Worlds & Scenes 65 · 🧰 Web Pages & Tools 71 · 🎬 Animation & Film (with source) 21 · 📺 Video-only Demos 173 · 🤝 Contributing ⭐ Most Loved Starry Nightrider @ebbyamir · ♥ 17.9k · ▶…",
-    "pushed_at": "2026-12-08T06:30:50Z",
+    "excerpt": "Things people built with Claude Fable 5.2 that you can actually open and play English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Français · Deutsch · Русский 🌐 Browse on the web: fablelist.000ooo.ooo (searchable, a page for every work) 🔗 Sister list: Awesome Opus 5.5 · opuslist.000ooo.ooo — things built with Claude Opus 5.5 Claude Fable 5.2 examples: 304 live works you can open (browser games, 3D worlds, web apps, animation) and 175 video demos, every link checked 2026-12-09. Updated daily; a ⭐ keeps it coming. 📑 Contents ⭐ Most Loved · 🆕 Recent · 🎮 Games 148 · 🌍 3D Worlds & Scenes 65 · 🧰 Web Pages & Tools 70 · 🎬 Animation & Film (with source) 21 · 📺 Video-only Demos 175 · 🤝…",
+    "pushed_at": "2026-12-09T14:06:45Z",
     "v": 2
   },
   "geekcompany/ResumeSample": {
@@ -266,7 +266,7 @@
   },
   "google/or-tools": {
     "excerpt": "OR-Tools - Google Optimization Tools Google's software suite for combinatorial optimization. About OR-Tools Codemap Installation Quick Start Documentation Contributing License About OR-Tools Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems. The suite contains: Two constraint programming solver (CP* and CP-SAT). Two linear programming solvers (Glop and PDLP). Wrappers around commercial and other open source solvers, including mixed integer solvers (MPSolver and MathOpt). Bin packing, set covering, and knapsack algorithms. Algorithms for the Traveling Salesman Problem and Vehicle Routing Problem…",
-    "pushed_at": "2026-12-08T12:33:42Z",
+    "pushed_at": "2026-12-08T18:13:34Z",
     "v": 2
   },
   "greyhatguy007/Machine-Learning-Specialization-Coursera": {
@@ -295,8 +295,8 @@
     "v": 2
   },
   "jlcodes99/cockpit-tools": {
-    "excerpt": "Cockpit Tools English · Portuguese (BR) · 한국어 · 简体中文 一款通用的 AI IDE 账号管理工具，目前支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode 和 WorkBuddy AI，并支持多账号多实例并行运行。 本工具旨在帮助用户高效管理多个 AI IDE 账号，支持一键切换、配额监控、自动唤醒与应用多开并行运行，助您充分利用不同账号的资源。 功能：一键切号 · 多账号管理 · 应用多开 · 配额监控 · 唤醒任务 · 插件联动 · GitHub Copilot 管理 · Windsurf 管理 · Kiro 管理 · Cursor 管理 · Grok CLI 管理 · CodeBuddy 管理 · CodeBuddy CN 管理 · Qoder / Qoder CN 管理 · Trae 套件管理 · Zed 管理 · ZCode 管理 WorkBuddy AI 国际版（macOS、Windows）：支持浏览器授权、本机或 JSON 导入、积分余额和桌面客户端切号。 Gemini 桌面版（仅 macOS）支持账号授权、额度和 AI 点数查询、切号和启动，以及账号备注的 JSON 导入和导出。 T3…",
-    "pushed_at": "2026-12-07T17:33:59Z",
+    "excerpt": "Cockpit Tools English · Portuguese (BR) · 한국어 · 简体中文 一款通用的 AI IDE 账号管理工具，目前支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。 本工具旨在帮助用户高效管理多个 AI IDE 账号，支持一键切换、配额监控、自动唤醒与应用多开并行运行，助您充分利用不同账号的资源。 功能：一键切号 · 多账号管理 · 应用多开 · 配额监控 · 唤醒任务 · 插件联动 · GitHub Copilot 管理 · Windsurf 管理 · Kiro 管理 · Cursor 管理 · Grok CLI 管理 · CodeBuddy 管理 · CodeBuddy CN 管理 · Qoder / Qoder CN 管理 · Trae 套件管理 · Zed 管理 · ZCode 管理 WorkBuddy AI 国际版（macOS、Windows）：支持浏览器授权、本机或 JSON 导入、积分余额和桌面客户端切号。 Gemini 桌面版（仅 macOS）支持账号授权、额度和 AI 点数查询、切号和启动，以及账号备注的 JSON 导入和导出。 T3…",
+    "pushed_at": "2026-12-09T09:25:12Z",
     "v": 2
   },
   "kevin-wayne/algs4": {
@@ -311,7 +311,7 @@
   },
   "lbjlaq/Antigravity-Manager": {
     "excerpt": "Antigravity Tools 🚀 Professional Account Management & Protocol Proxy System for AI Services (v5.0.6) Antigravity Tools Multi-platform automation & multi-account matrix dispatch console Features • GUI Overview • Architecture • Installation • Integration 简体中文 Antigravity Tools is an all-in-one desktop application designed for developers and AI enthusiasts. It perfectly combines multi-account management, protocol conversion, and smart request scheduling to provide you with a stable, high-speed, and low-cost Local AI Relay Station. By leveraging this app, you can transform common Web Sessions (Google/Anthropic) into standardized API interfaces, completely eliminating the protocol gap between…",
-    "pushed_at": "2026-12-08T12:05:19Z",
+    "pushed_at": "2026-12-09T14:36:09Z",
     "v": 2
   },
   "lemomo-ai/lemo-opuscar": {
@@ -346,7 +346,7 @@
   },
   "openclaw/openclaw": {
     "excerpt": "OpenClaw 🦞 — Your assistant, on your devices, in your chats OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference. Yours, with no catch. State, memory, and credentials live on your hardware. Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else. Your prompts go to the model provider and chat platforms you configure, plus any…",
-    "pushed_at": "2026-12-08T13:25:24Z",
+    "pushed_at": "2026-12-09T15:06:03Z",
     "v": 2
   },
   "qwdwqfwq/topconf-paper-figure-gallery": {
@@ -376,7 +376,7 @@
   },
   "vercel-labs/skills": {
     "excerpt": "skills The CLI for the open agent skills ecosystem. Agent skills are reusable instructions that teach coding agents how to perform tasks, from reviewing code to working with a library. Discover skills at skills.sh. Supports OpenCode, Claude Code, Codex, Cursor, and 75 more. Install a Skill Requires Node.js 22.20 or later. Run this from your project: Choose the skills and coding agents to install to. Skills are installed to the current project by default; add -g to make them available across projects. See the installation reference for source formats, private repositories, and all options. Other Commands Command Description npx skills find [query] Search for skills npx skills install Restore…",
-    "pushed_at": "2026-12-07T02:36:05Z",
+    "pushed_at": "2026-12-09T07:52:48Z",
     "v": 2
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
@@ -396,12 +396,12 @@
   },
   "wynter-yaxley/atrium-desktop": {
     "excerpt": "Atrium Desktop 不仅仅是桌面美化。 保留 Windows 的用法，换上一块实时折射的液态玻璃， 再用同一套设计语言，把任务栏、菜单栏、开始菜单、启动台、控制中心、通知和小组件连成一个整体。 下载 · 功能 · 开始使用 · English 不仅仅是桌面美化 Windows 的桌面是几代设计叠起来的：任务栏、托盘、开始菜单、通知、快捷设置，各有各的圆角、字号和动画。Atrium 把每天看到的这一层重新做了一遍，但没有改变你用 Windows 的方式。 用法不变：固定应用、切换窗口、右键菜单、把文件拖到应用图标上打开，都和原来一样。 同一块玻璃：栏、面板、菜单、通知和小组件用的是同一种材质，实时映出背后的桌面。 同一套设计语言：圆角、间距、字体和动画遵循同一套规则，同一种控件在哪里都是同样的手感。 四个独立模块：任务栏、顶部菜单栏、桌面小组件和台前调度可以分别打开，只用其中一个也行。 多语言界面：设置中心的“系统 → 语言”可选择简体中文、English、Русский、Türkçe，或跟随 Windows；栏、面板、菜单、通知、小组件和设置中心一起切换。语言文案在 locales/ 下，每门语言一个 JSON 文件；没有翻译的词条回退英文。 干净：不向系统进程注入代码，不改系统文件，不装服务，不需要管理员权限。退出后，Windows 自己的任务栏照常回来。 功能 液态与磨砂 玻璃会折射背后的画面，边缘带一点高光和色散。喜欢通透，用液态（左）；喜欢安静，用磨砂（右）。透明度、模糊和折射强度也可以在设置中心里自己调。玻璃上的文字会跟着背后的明暗自动换成深色或浅色…",
-    "pushed_at": "2026-12-07T14:48:21Z",
+    "pushed_at": "2026-12-08T17:57:19Z",
     "v": 2
   },
   "yilewang/llm-for-zotero": {
     "excerpt": "LLM-for-Zotero: A Research Agent System for your Zotero Library LLM-for-Zotero brings Large Language Models into the Zotero reader, so you can ask questions, summarize papers, inspect figures, compare sources, and save notes without leaving your library. It works with standard API providers, local OpenAI-compatible models, WebChat, Codex App-Server, and Claude Code. website: LLM-for-Zotero Documentation: Chinese Demo Video At a Glance Quick Start What's New Configuration Demos File-Based Notes Agent Mode Skills General Web Search WebChat Setup Codex Setup Claude Code Setup MinerU PDF Parsing Privacy and Data Flow Roadmap FAQ Contributing Community Plugins At a Glance Chat with the current…",
-    "pushed_at": "2026-12-08T03:08:37Z",
+    "pushed_at": "2026-12-08T21:00:57Z",
     "v": 2
   },
   "yrui-cmd/cell_su7": {
