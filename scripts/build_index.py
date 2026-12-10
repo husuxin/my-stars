@@ -382,8 +382,7 @@ class Classifier:
             str(key).lower(): str(value)
             for key, value in (overrides.get("notes") or {}).items()
         }
-        self.pinned_order = [str(name).lower() for name in (overrides.get("pinned") or [])]
-        self.pinned = set(self.pinned_order)
+        self.pinned = dict.fromkeys(str(name).lower() for name in (overrides.get("pinned") or []))
 
     def forced_category(self, full_name: str):
         raw = self.overrides.get(full_name.lower())
@@ -422,6 +421,10 @@ class Classifier:
 
     def is_pinned(self, full_name: str) -> bool:
         return full_name.lower() in self.pinned
+
+    def pinned_repos(self, repos):
+        by_name = {repo["full_name"].lower(): repo for repo in repos}
+        return [by_name[name] for name in self.pinned if name in by_name]
 
 
 def build_groups(repos, classifier: Classifier, config: dict):
@@ -561,12 +564,7 @@ def make_readme(login, repos, groups, classifier, config, site, now):
     rng = random.Random(f'{login}:{now.date().isoformat()}:revisit')
     revisit = rng.sample(older, min(6, len(older)))
 
-    repo_by_name = {repo["full_name"].lower(): repo for repo in repos}
-    pinned = [
-        repo_by_name[name]
-        for name in classifier.pinned_order
-        if name in repo_by_name
-    ]
+    pinned = classifier.pinned_repos(repos)
 
     lines = []
     lines.append("<!-- 该文件由 scripts/build_index.py 自动生成，请勿直接编辑。 -->")
@@ -593,7 +591,7 @@ def make_readme(login, repos, groups, classifier, config, site, now):
     lines.append("")
 
     if pinned:
-        lines.append("## 📌 置顶")
+        lines.append("## 📌 精选收藏")
         lines.append("")
         for repo in pinned:
             lines.append(item_line(repo, classifier.note(repo["full_name"]), max_description))
@@ -660,7 +658,7 @@ def make_readme(login, repos, groups, classifier, config, site, now):
         "- 改分类：在 `overrides.json` 的 `categories` 里写 `\"仓库全名\": \"分类名\"`，可覆盖自动分类。"
     )
     lines.append(
-        "- 置顶：把仓库全名加入 `overrides.json` 的 `pinned` 数组。"
+        "- 将仓库全名按展示顺序写入 `overrides.json` 的 `pinned` 数组，README 和搜索页首页将同步显示这些精选收藏。"
     )
     if site.get("site_url"):
         lines.append(f"- 搜索页：[{site['site_url'].rstrip('/')}/]({site['site_url'].rstrip('/')}/)")
@@ -710,6 +708,7 @@ def make_site_data(login, repos, groups, classifier, now):
         "login": login,
         "generated_at": now.isoformat(timespec="minutes"),
         "count": len(stars),
+        "pinned": [repo["full_name"] for repo in classifier.pinned_repos(repos)],
         "categories": [
             {"heading": group["heading"], "count": len(group["items"])}
             for group in groups

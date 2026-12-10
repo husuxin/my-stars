@@ -67,6 +67,19 @@
   .hero-links a { color: var(--accent); font-weight: 650; text-decoration: none; }
   .hero-links a:hover { text-decoration: underline; }
   main { max-width: 1320px; margin: 0 auto; padding: 0 24px 64px; }
+  .picks { margin: 0 0 16px; border-block: 1px solid var(--border); padding: 12px 0; }
+  .picks h2 { margin: 0 0 7px; font-size: 14px; }
+  .pick-list {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 8px 24px; list-style: none; margin: 0; padding: 0;
+  }
+  .pick-list li { min-width: 0; }
+  .pick-list a { display: block; color: var(--text); font-size: 13px; text-decoration: none; }
+  .pick-list a:hover, .pick-list a:focus-visible { color: var(--accent); text-decoration: underline; }
+  .pick-name {
+    display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+    color: var(--muted); font-size: 11px;
+  }
   .toolbar {
     position: sticky; top: 0; z-index: 20;
     display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
@@ -274,6 +287,10 @@
 </header>
 
 <main>
+  <section class="picks" id="picks" aria-labelledby="picks-heading" hidden>
+    <h2 id="picks-heading">精选收藏</h2>
+    <ul class="pick-list" id="pick-list"></ul>
+  </section>
   <div class="toolbar">
     <div class="search-wrap">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -339,6 +356,8 @@
   var grid = $("#grid");
   var empty = $("#empty");
   var resultCount = $("#result-count");
+  var picks = $("#picks");
+  var pickList = $("#pick-list");
 
   var escapeHTML = function (value) {
     return String(value == null ? "" : value).replace(/[&<>"']/g, function (ch) {
@@ -376,6 +395,28 @@
   $("#stat-stars").textContent = formatStars(stars.reduce(function (sum, s) { return sum + (s.stars || 0); }, 0));
   $("#stat-langs").textContent = Object.keys(langCounts).length;
   $("#stat-cats").textContent = categories.length;
+
+  var starsByName = new Map(stars.map(function (star) { return [star.full_name, star]; }));
+  (data.pinned || []).forEach(function (name) {
+    var star = starsByName.get(name);
+    if (!star || !isHTTP(star.url)) return;
+    var item = document.createElement("li");
+    var link = document.createElement("a");
+    link.href = star.url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    if (star.note) {
+      link.appendChild(document.createTextNode(star.note));
+      var label = document.createElement("span");
+      label.className = "pick-name";
+      label.textContent = name;
+      link.appendChild(label);
+    } else {
+      link.textContent = name;
+    }
+    item.appendChild(link);
+    pickList.appendChild(item);
+  });
 
   function addChip(label, value) {
     var button = document.createElement("button");
@@ -534,6 +575,8 @@
 
   function apply() {
     var tokens = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    picks.hidden = !pickList.childElementCount || tokens.length > 0 || state.cat !== "all" ||
+      state.lang !== "all" || state.notes || state.sort !== "stars";
     var list = stars.filter(function (star) {
       if (state.cat !== "all" && star.category !== state.cat) return false;
       if (state.lang !== "all" && star.language !== state.lang) return false;

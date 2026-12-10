@@ -2,14 +2,19 @@
   "login": "husuxin",
   "generated_at": "2026-12-09T23:07+08:00",
   "count": 86,
+  "pinned": [
+    "SimoneRichetti/VRPTW-Column-Generation",
+    "ai-for-decision-making-tue/Job_Shop_Scheduling_Benchmark_Environments_and_Instances",
+    "alibaba/clusterdata"
+  ],
   "categories": [
     {
       "heading": "🤖 AI / LLM / Agent",
-      "count": 32
+      "count": 31
     },
     {
       "heading": "🧮 运筹优化 / 科学计算",
-      "count": 9
+      "count": 11
     },
     {
       "heading": "🔬 科研 / 论文工具",
@@ -53,7 +58,7 @@
     },
     {
       "heading": "🐍 Python",
-      "count": 9
+      "count": 8
     },
     {
       "heading": "☕ Java",
@@ -103,7 +108,7 @@
       "license": "MIT",
       "excerpt": "Auto-claude-code-research-in-sleep (ARIS ⚔️🌙) · · · · · · · · 💬 Join Community · 🌱 *ARIS is a methodology, not a platform. What matters is the research workflow — take it wherever you go.* 💡 *Use ARIS as a skill-based workflow in Claude Code / Codex CLI / Cursor / Trae / Antigravity / GitHub Copilot CLI / OpenClaw / DeepSeek Harness — enjoy any way you like!* *The executor drives, an independent model (Codex MCP by default) reviews. Alternative model combinations, including ModelScope-hosted models, need no Claude or OpenAI API.* 📦 *Those are the skills installed directly. Want it in one command? ARIS also ships as a standalone CLI and as plugins:* · · · 🤝 SuperARIS — Your personal research…",
       "category": "🤖 AI / LLM / Agent",
-      "note": ""
+      "note": "搭建自动科研流程时，参考它怎样安排不同模型交叉评审同一份研究方案。"
     },
     {
       "full_name": "MisaZhu/ewokos",
@@ -143,7 +148,7 @@
       "license": "",
       "excerpt": "Alibaba Cluster Trace Program Overview The *Alibaba Cluster Trace Program* is published by Alibaba Group. By providing cluster trace from real production, the program helps the researchers, students and people who are interested in the field to get better understanding of the characterastics of modern internet data centers (IDC's) and the workloads. So far, several versions of traces have been released: *cluster-trace-v2017* includes about 1300 machines in a period of 12 hours. The trace-v2017 firstly introduces the collocation of online services (aka long running applications) and batch workloads. To see more about this trace, see related documents (trace_2017). Download link is available…",
       "category": "🔬 科研 / 论文工具",
-      "note": ""
+      "note": "研究集群调度时，从阿里生产集群的公开轨迹里找工作负载数据。"
     },
     {
       "full_name": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -181,7 +186,7 @@
       "license": "",
       "excerpt": "Auto-Empirical Research Skills (AERS) 面向实证社会科学研究的 AI 智能体技能库 语言： English · 简体中文（默认） · 繁體中文 · 日本語 · 한국어 Stanford REAP × StatsPAI 由斯坦福大学 REAP 实证研究方法团队开发与维护 摘要 AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 catalog/skills.json 为准），覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格与图形、论文写作、同行评审与投稿等研究环节。 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游快照形式收录，并保留来源与许可证信息。与单纯的数量汇编不同，本库旗舰流程的行为由数值基准与行为评测加以检验：基准任务在每次运行时从原始数据重新计算标准答案，因此无法通过硬编码数值通过检验。 使用入口。 Skill 检索页支持按方法、研究阶段、编程语言与许可证筛选全部 skill；在终端执行 make quickstart 可输出同样的概览。各合集的完整描述见 docs/CONTENT_ZH.md；英文读者请参阅 README-en.md。 质量保证 计算引擎：StatsPAI 安装与使用 端到端研究流程 合集目录 文档结构与维护 项目历程 引用…",
       "category": "🔬 科研 / 论文工具",
-      "note": ""
+      "note": "做实证研究时，按识别策略、估计方法和稳健性检验找对应工作流。"
     },
     {
       "full_name": "NineAbyss/OR-License",
@@ -200,7 +205,7 @@
       "license": "Apache-2.0",
       "excerpt": "OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners OR-License is an operations research benchmark with 31 tasks, their data, an interactive business-information simulator, and an evaluation pipeline. An agent asks for information, writes an optimization program in an isolated environment, and submits solution files. Task-specific evaluators check feasibility and compute objectives. Selected tasks also require a review of the submitted optimization source. This repository contains the evaluation code and every task directory. Files too large for git (the shared bike observation tables and the financial replay data) are distributed as the OR-License dataset and…",
       "category": "🤖 AI / LLM / Agent",
-      "note": ""
+      "note": "评估运筹建模智能体时，用这里的业务问答任务检验模型能否给出可行解。"
     },
     {
       "full_name": "yilewang/llm-for-zotero",
@@ -229,7 +234,7 @@
       "license": "AGPL-3.0",
       "excerpt": "LLM-for-Zotero: A Research Agent System for your Zotero Library LLM-for-Zotero brings Large Language Models into the Zotero reader, so you can ask questions, summarize papers, inspect figures, compare sources, and save notes without leaving your library. It works with standard API providers, local OpenAI-compatible models, WebChat, Codex App-Server, and Claude Code. website: LLM-for-Zotero Documentation: Chinese Demo Video At a Glance Quick Start What's New Configuration Demos File-Based Notes Agent Mode Skills General Web Search WebChat Setup Codex Setup Claude Code Setup MinerU PDF Parsing Privacy and Data Flow Roadmap FAQ Contributing Community Plugins At a Glance Chat with the current…",
       "category": "🤖 AI / LLM / Agent",
-      "note": ""
+      "note": "在 Zotero 里对照多篇文献、追问图表，再把阅读笔记存回文献库。"
     },
     {
       "full_name": "lemomo-ai/lemo-opuscar",
@@ -2047,7 +2052,7 @@
       "open_issues": 2,
       "license": "MIT",
       "excerpt": "Job Shop Scheduling Benchmark: Environments and Instances for Learning and Non-learning Methods 📖 Overview: This repository provides a comprehensive benchmarking environment for a variety of machine scheduling problems, including Job Shop Scheduling (JSP), Flow Shop Scheduling (FSP), Flexible Job Shop Scheduling (FJSP), FJSP with Assembly constraints (FAJSP), FJSP with Sequence-Dependent Setup Times (FJSP-SDST), and the online FJSP (with online job arrivals). It aims to be a centralized hub for researchers, practitioners, and enthusiasts interested in tackling machine scheduling challenges. 🛠 Solution Methods: The repository includes exact, heuristic and learning based solution methods…",
-      "category": "🤖 AI / LLM / Agent",
+      "category": "🧮 运筹优化 / 科学计算",
       "note": "车间调度基准算例与多种求解方法，做对比实验用"
     },
     {
@@ -2066,7 +2071,7 @@
       "open_issues": 0,
       "license": "",
       "excerpt": "MOEA-D-and-NSGA--for-FJSP this repo has use MOEA/D and NSGA-Ⅱ to solve multi-objective FJSP problem",
-      "category": "🐍 Python",
+      "category": "🧮 运筹优化 / 科学计算",
       "note": "MOEA/D + NSGA-II 解多目标柔性车间调度"
     },
     {

@@ -1,5 +1,9 @@
 {
-  "pinned": [],
+  "pinned": [
+    "SimoneRichetti/VRPTW-Column-Generation",
+    "ai-for-decision-making-tue/Job_Shop_Scheduling_Benchmark_Environments_and_Instances",
+    "alibaba/clusterdata"
+  ],
   "notes": {
     "029danio/fly": "机场推荐与节点评测，纯信息页，不是代码",
     "521xueweihan/HelloGitHub": "每月一期的开源项目月刊，适合找入门项目",
@@ -9,8 +13,10 @@
     "Aihong-Sun/MOEA-D-and-NSGA--for-FJSP": "MOEA/D + NSGA-II 解多目标柔性车间调度",
     "alchaincyf/huashu-skills": "花叔的 Agent Skills 合集，中文技能包参考",
     "AlephAITech/DoubaoWorkGuide": "豆包工作流中文指南，Skills、连接器、多 Agent 示例",
+    "alibaba/clusterdata": "研究集群调度时，从阿里生产集群的公开轨迹里找工作负载数据。",
     "anthropics/skills": "Anthropic 官方 Skills 示例，写自定义技能先看这里",
     "billryan/resume": "LaTeX 简历模板，排版干净，支持中文",
+    "brycewang-stanford/Auto-Empirical-Research-Skills": "做实证研究时，按识别策略、估计方法和稳健性检验找对应工作流。",
     "coin-or/pulp": "轻量 Python 线性规划建模，小模型上手快",
     "datawhalechina/machine-learning-toy-code": "西瓜书配套代码，公式和实现对照看",
     "datawhalechina/pumpkin-book": "南瓜书，西瓜书里难懂公式的逐条推导",
@@ -38,6 +44,7 @@
     "Lordog/dive-into-llms": "动手学大模型系列教程，系统过一遍 LLM 基础",
     "MetaCubeX/ClashMetaForAndroid": "Android 上基于规则的代理客户端",
     "MorvanZhou/agentup": "把 AI 助手当联系人用的桌面应用",
+    "NineAbyss/OR-License": "评估运筹建模智能体时，用这里的业务问答任务检验模型能否给出可行解。",
     "NJUWallSpider/IECourseGuide": "南大工业工程课程指南，IE 学习路线和资料",
     "nz-fm/CG_Heterogeneous_VRP": "异构车队 VRP 的列生成复现（Choi & Tcha 2005）",
     "openai/gym": "强化学习环境标准接口，老牌但经典",
@@ -57,12 +64,17 @@
     "Unicorn369/HookEuicc": "伪装支持 eSIM 并获取激活码（Android）",
     "v2fly/v2ray-core": "代理协议核心实现，网络工具底层参考",
     "vercel-labs/skills": "npx skills：安装和管理 Agent 技能包的命令行工具",
+    "wanshuiyin/Auto-claude-code-research-in-sleep": "搭建自动科研流程时，参考它怎样安排不同模型交叉评审同一份研究方案。",
     "wesm/pydata-book": "《利用 Python 进行数据分析》配套 notebook",
     "wujianjack/optimizationmodels": "各种求解器的优化模型代码合集",
     "wurmen/Genetic-Algorithm-for-Job-Shop-Scheduling-and-NSGA-II": "用 GA / NSGA-II 解车间调度的入门实现",
     "Xiaoc7r/DOVideo-AI": "长视频理解 Video Agent 平台，视频 RAG 参考",
+    "yilewang/llm-for-zotero": "在 Zotero 里对照多篇文献、追问图表，再把阅读笔记存回文献库。",
     "Yuan1z0825/nature-skills": "偏 Nature 风格的学术表达与科研绘图 Skill",
     "yuzhenfeng2002/Multi-Commodity-Network-Flow": "用 Dantzig-Wolfe 分解解多商品网络流"
   },
-  "categories": {}
+  "categories": {
+    "ai-for-decision-making-tue/Job_Shop_Scheduling_Benchmark_Environments_and_Instances": "运筹优化 / 科学计算",
+    "Aihong-Sun/MOEA-D-and-NSGA--for-FJSP": "运筹优化 / 科学计算"
+  }
 }
