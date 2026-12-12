@@ -41,12 +41,12 @@
   },
   "HKUDS/DeepTutor": {
     "excerpt": "DeepTutor: Lifelong Personalized Tutoring Features · Get Started · Explore · CLI · Ecosystem · Community 🤝 We're actively recruiting maintainers! See the Contributing Guide for the roles, requirements and how to apply. Sponsors & Partners Sponsors ModelGo is an AI API platform that provides unified access to mainstream models, including Claude, GPT, Gemini, and DeepSeek (40% off v4.1 Flash). Sign up and receive up to a $25 bonus when you top up. Partners Why am I seeing this? 📦 Releases [2026.12.10] v1.7.6 — View knowledge-base figures in chat, edit Mastery Path sources, contribute EduHub skills by pull request, and use new speech, media, search, and parsing providers. Past releases (more…",
-    "pushed_at": "2026-12-11T17:14:38Z",
+    "pushed_at": "2026-12-12T13:59:33Z",
     "v": 2
   },
   "HKUDS/Vibe-Trading": {
-    "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting · 3 Algorithmic Trading · 4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 📰 News 2026-12-11 🛠️ SEC fundamentals, options, attribution and agent-loop fixes — SEC fundamentals no longer combine figures a company filed in two currencies: a fiscal Q4, trailing-twelve-month total, growth rate or ratio whose inputs mix currencies is left empty instead of…",
-    "pushed_at": "2026-12-11T14:36:51Z",
+    "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting · 3 Algorithmic Trading · 4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 📰 News 2026-12-12 🔬 Desk preview for multi-agent research — Start a study with /desk run and keep chatting while it runs. A lead agent assigns work to specialists, cites the evidence behind the report and flags gaps. The lead and specialists with compute access can backtest…",
+    "pushed_at": "2026-12-12T16:53:07Z",
     "v": 2
   },
   "Ixiaohuihuihui/Tiny-Defect-Detection-for-PCB": {
@@ -96,12 +96,12 @@
   },
   "MetaCubeX/ClashMetaForAndroid": {
     "excerpt": "Clash Meta for Android A Graphical user interface of Clash.Meta for Android Feature Feature of Clash.Meta Requirement Android 5.0+ (minimum) Android 7.0+ (recommend) armeabi-v7a , arm64-v8a, x86 or x86_64 Architecture Build Update submodules Install OpenJDK 11, Android SDK, CMake and Golang Create local.properties in project root with (Optional) Custom app package name. Add the following configuration to local.properties. properties keystore.path=/path/to/keystore/file keystore.password= key.alias= key.password= bash ./gradlew app:assembleAlphaRelease Automation APP package name is com.github.metacubex.clash.meta Toggle Clash.Meta service status Send intent to activity…",
-    "pushed_at": "2026-12-11T16:36:17Z",
+    "pushed_at": "2026-12-12T09:40:15Z",
     "v": 2
   },
   "MisaZhu/ewokos": {
     "excerpt": "EwokOS Language: English 中文 EwokOS is a lightweight microkernel operating system built for edge computing in the AI era, adapted to a wide range of platforms: QEMU, Raspberry Pi families, x86, RISC-V, Qualcomm 8gen3, NVIDIA Jetson Orin Nano, handhelds, and more. EwokOS is not a fork or modification of Linux or any other existing OS — the kernel, user-space services, GUI/window system, and native C library (libewoksys) are all written from scratch for this project; only portable third-party libraries (zlib, wolfssl, FreeType, etc.) and the cross-toolchain runtime are bundled on top. The project combines a small kernel with a large user-space stack — core services, storage, graphics, an…",
-    "pushed_at": "2026-12-11T17:59:17Z",
+    "pushed_at": "2026-12-12T15:12:20Z",
     "v": 2
   },
   "MorvanZhou/agentup": {
@@ -121,7 +121,7 @@
   },
   "OpenByteInc/QuantDinger": {
     "excerpt": "QuantDinger — Open-Source AI Quant Research Platform Turn a market idea into a strategy you can test and run. Research with AI → Build in Python → Backtest → Paper trade → Go live Open Byte Inc. English · 简体中文 · 繁體中文 · 日本語 · Deutsch · Français · Tiếng Việt Try QuantDinger · Watch the demo · Quick install Browse the source code on GitHub Sponsors Atlas Cloud AI inference sponsor Amazon Web Services Cloud infrastructure sponsor OpenAI Open-source development tooling sponsor NVIDIA Inception Quick start · Overview · Product tour · AI agents and MCP · Documentation · Community and support · Architecture Quick start If you are unsure whether to choose Windows, Linux/macOS, a cloud server, SaaS…",
-    "pushed_at": "2026-12-11T15:35:08Z",
+    "pushed_at": "2026-12-12T16:58:34Z",
     "v": 2
   },
   "RahulShagri/Interactive-Assembly-Line-Balancer": {
@@ -136,7 +136,7 @@
   },
   "SmilingWayne/me": {
     "excerpt": "笑笑的网站 xiaoxiao's website 🇨🇳你好！🇬🇧Hello! 🇫🇷Bonjour! 🇪🇸Hola! 🇷🇺привет! 🇸🇦 مرحباً My name is \"xiaoxiao\" (“笑笑”, Pronounced as \"/ɕjɑʊ˥˩/ /ɕjɑʊ˥˩/\" in IPA. In Mandarin It means \"Smile! 😊\"). You can call me \"Wayne / Winnie\". Welcome to my personal website! Glad to meet you here in cyber world! Hope you also like this place! Feel free to drop by for a cup of coffee ☕️~ Initially, it was built for reading notes and knowledge sharing. Later it evolved into a diversified personal website. Now you can find not only aforementioned contents but self-learning notes, personal thoughts, site-building guidelines and so on. Features, contents update log and bug-fix records can be found in Issues of the repo…",
-    "pushed_at": "2026-12-09T15:14:05Z",
+    "pushed_at": "2026-12-12T06:14:02Z",
     "v": 2
   },
   "SoYuCry/awesome-quant-interview": {
@@ -165,8 +165,8 @@
     "v": 2
   },
   "Xiaoc7r/DOVideo-AI": {
-    "excerpt": "DOVideo-AI 面向长视频内容理解的 Video Agent 上传视频，提出分析目标，获得带时间戳证据的结构化结论，并围绕同一视频继续追问。 项目预览 · 核心功能 · 系统流程 · 本地运行 · Infistar 接入 · 赞助 赞助 DOVideo-AI × Infistar 无限星河AI｜Claude、GPT、Gemini、Grok、DeepSeek 等全家桶，一个 Key，官方价的零头 以下文案由赞助方 Infistar 提供。通过专属链接注册可能为项目带来推广分成。 💥 低至官方 0.1 折，省 99%：同样的模型，只花官方价的零头 ✅ 官方渠道，100% 官方纯血模型：不降智、不掺水，每个模型都能验真 ⚡ 上千线路安全冗余自动切换：一条线出问题马上换下一条，不再总是报错 🧩 200+ 个模型、16 个品牌：文本、图片、视频一个 Key 全搞定 🏆 100+ 顶级开源项目都在推荐，最高 10 万+ star 🎯 长视频语音识别、关键帧提取与多模态检索推理，一个 Key 稳定调用主流模型与 Embedding 🎁 DOVideo-AI用户专属：通过专属链接注册直接送 ¥5 项目内可选的 Infistar Profile 用于推理和 Embedding，语音转写使用原有配置。详见 Infistar 模型接入。 项目预览 视频工作台集中管理解析任务。选中视频后可手动选择分析模式，也可交给 Agent 自动判断。分析结果会展示结构化结论、时间戳证据、执行计划、阶段轨迹和质量评估，并支持结合历史上下文继续追问。 视频工作台 上传视频、管理解析任务 Agent 目标输入…",
-    "pushed_at": "2026-12-11T10:15:46Z",
+    "excerpt": "DOVideo-AI 面向长视频内容理解的 Video Agent 上传视频，提出分析目标，获得带时间戳证据的结构化结论，并围绕同一视频继续追问。 项目预览 · 核心功能 · 系统流程 · 本地运行 · Infistar 接入 · 赞助 项目预览 视频工作台集中管理解析任务。选中视频后可手动选择分析模式，也可交给 Agent 自动判断。分析结果会展示结构化结论、时间戳证据、执行计划、阶段轨迹和质量评估，并支持结合历史上下文继续追问。 视频工作台 上传视频、管理解析任务 Agent 目标输入 选择分析模式，输入任务目标 更多界面截图 登录与注册 Agent 分析详情 核心功能 长视频处理天然是长耗时、高资源消耗、外部调用成本敏感的场景。DoVideoAI 的设计都围绕这一背景展开，可以概括为四层能力。 🎬 可靠的视频任务链路 把大文件上传与耗时的视频解析从请求主链路中剥离，提交即返回，不阻塞、不重复烧钱。 分片上传 + 断点续传 — 前端按 5 MB 分片，Redis 记录已完成分片，MinIO 保存合并后的视频，弱网中断后可从断点续传。 异步削峰 — RocketMQ 将视频解析移出请求线程，提交后立即返回任务 ID；任务按「媒体记录 + 分析目标 + 模式」隔离，同内容结果通过共享锁复用，避免重复消费和重复计算。 成本护栏 — 用户级与全局令牌桶限制 AI 请求速率；ASR 与模型调用采用有限次数的指数退避重试，兜底第三方网络抖动。 🧩 时序多模态 VideoContext 把语音、画面文字与时间戳融合成一份可检索、可校验的统一上下文。 双分支抽取 — FFmpeg…",
+    "pushed_at": "2026-12-12T16:32:02Z",
     "v": 2
   },
   "Yuan1z0825/nature-skills": {
@@ -176,7 +176,7 @@
   },
   "ZhuLinsen/daily_stock_analysis": {
     "excerpt": "📈 股票智能分析系统 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 产品预览 · 功能特性 · 快速开始 · 推送效果 · 文档中心 · 完整指南 简体中文 English 繁體中文 [!TIP] 🔎 不知道选哪只股？ 开源选股 AlphaSift 每日选股+策略跟踪 → 免安装在线看今日选股 💖 赞助商 (Sponsors) 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型，支持大陆正规商务合作。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障 ；单笔充值 US$20 解锁 GPT 0.015x ， US$50 解锁 Claude 0.03x 。 专属链接注册 100+ 模型 $5 包月，Claude 1.9 折、GPT 0.9 折、DeepSeek 5.8 折，首充立减 20%。 专属链接注册 🖥️ 产品预览 点击动图查看完整演示 ✨ 功能特性 能力 覆盖内容 AI 决策报告 核心结论、评分、趋势、买卖点位、风险警报、催化因素、操作检查清单 多市场数据聚合 覆盖 A股、港股、美股、日股、韩股、台股、澳股（ASX）和 ETF，支持行情、K 线、技术指标、新闻、公告、基本面与报告辅助数据；不同市场的数据源和能力边界见 市场支持边界 Web / 桌面工作台…",
-    "pushed_at": "2026-12-09T15:35:11Z",
+    "pushed_at": "2026-12-12T16:36:40Z",
     "v": 2
   },
   "aa1143/NamiGPT": {
@@ -251,7 +251,7 @@
   },
   "f/prompts.chat": {
     "excerpt": "prompts.chat The world's largest open-source prompt library for AI Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more formerly known as Awesome ChatGPT Prompts 🌐 Browse Prompts • 📖 Read the Book • 📄 View on GitHub • 🚀 Self-Host 🏆 Featured in Forbes · 🎓 Referenced by Harvard , Columbia · 📄 40+ academic citations · ❤️ Most liked dataset on Hugging Face ⭐ 143k+ GitHub stars · 🏅 GitHub Staff Pick · 🚀 First prompt library (Dec 2022) Loved by AI pioneers: Greg Brockman (OpenAI Co-Founder) · Wojciech Zaremba (OpenAI Co-Founder) · Clement Delangue (Hugging Face CEO) · Thomas Dohmke (Former GitHub CEO) What is this? A curated collection of prompts for AI chat models. Originally created for…",
-    "pushed_at": "2026-12-11T15:22:07Z",
+    "pushed_at": "2026-12-12T07:00:13Z",
     "v": 2
   },
   "feiniaoyun/feiniaoyun": {
@@ -260,8 +260,8 @@
     "v": 2
   },
   "fengyiqicoder/awesome-fable-5.2": {
-    "excerpt": "Things people built with Claude Fable 5.2 that you can actually open and play English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Français · Deutsch · Русский 🌐 Browse on the web: fablelist.000ooo.ooo (searchable, a page for every work) 🔗 Sister list: Awesome Opus 5.5 · opuslist.000ooo.ooo — things built with Claude Opus 5.5 Claude Fable 5.2 examples: 309 live works you can open (browser games, 3D worlds, web apps, animation) and 179 video demos, every link checked 2026-12-11. Updated daily; a ⭐ keeps it coming. 📑 Contents ⭐ Most Loved · 🆕 Recent · 🎮 Games 152 · 🌍 3D Worlds & Scenes 65 · 🧰 Web Pages & Tools 70 · 🎬 Animation & Film (with source) 22 · 📺 Video-only Demos 179 · 🤝…",
-    "pushed_at": "2026-12-11T15:52:28Z",
+    "excerpt": "Things people built with Claude Fable 5.2 that you can actually open and play English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Français · Deutsch · Русский 🌐 Browse on the web: fablelist.000ooo.ooo (searchable, a page for every work) 🔗 Sister list: Awesome Opus 5.5 · opuslist.000ooo.ooo — things built with Claude Opus 5.5 Claude Fable 5.2 examples: 309 live works you can open (browser games, 3D worlds, web apps, animation) and 179 video demos, every link checked 2026-12-12. Updated daily; a ⭐ keeps it coming. 📑 Contents ⭐ Most Loved · 🆕 Recent · 🎮 Games 152 · 🌍 3D Worlds & Scenes 65 · 🧰 Web Pages & Tools 70 · 🎬 Animation & Film (with source) 22 · 📺 Video-only Demos 179 · 🤝…",
+    "pushed_at": "2026-12-12T01:42:37Z",
     "v": 2
   },
   "geekcompany/ResumeSample": {
@@ -306,7 +306,7 @@
   },
   "jlcodes99/cockpit-tools": {
     "excerpt": "Cockpit Tools English · Portuguese (BR) · 한국어 · 简体中文 一款通用的 AI IDE 账号管理工具，目前支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。 本工具旨在帮助用户高效管理多个 AI IDE 账号，支持一键切换、配额监控、自动唤醒与应用多开并行运行，助您充分利用不同账号的资源。 功能：一键切号 · 多账号管理 · 应用多开 · 配额监控 · 唤醒任务 · 插件联动 · GitHub Copilot 管理 · Windsurf 管理 · Kiro 管理 · Cursor 管理 · Grok CLI 管理 · CodeBuddy 管理 · CodeBuddy CN 管理 · Qoder / Qoder CN 管理 · Trae 套件管理 · Zed 管理 · ZCode 管理 WorkBuddy AI 国际版（macOS、Windows）：支持浏览器授权、本机或 JSON 导入、积分余额和桌面客户端切号。 Gemini 桌面版（仅 macOS）支持账号授权、额度和 AI 点数查询、切号和启动，以及账号备注的 JSON 导入和导出。 T3…",
-    "pushed_at": "2026-12-10T03:44:06Z",
+    "pushed_at": "2026-12-12T07:10:04Z",
     "v": 2
   },
   "kevin-wayne/algs4": {
@@ -321,7 +321,7 @@
   },
   "lbjlaq/Antigravity-Manager": {
     "excerpt": "Antigravity Tools 🚀 Professional Account Management & Protocol Proxy System for AI Services (v5.0.6) Antigravity Tools Multi-platform automation & multi-account matrix dispatch console Features • GUI Overview • Architecture • Installation • Integration 简体中文 Antigravity Tools is an all-in-one desktop application designed for developers and AI enthusiasts. It perfectly combines multi-account management, protocol conversion, and smart request scheduling to provide you with a stable, high-speed, and low-cost Local AI Relay Station. By leveraging this app, you can transform common Web Sessions (Google/Anthropic) into standardized API interfaces, completely eliminating the protocol gap between…",
-    "pushed_at": "2026-12-11T05:00:47Z",
+    "pushed_at": "2026-12-12T11:31:30Z",
     "v": 2
   },
   "lemomo-ai/lemo-opuscar": {
@@ -356,12 +356,12 @@
   },
   "openclaw/openclaw": {
     "excerpt": "OpenClaw 🦞 — Your assistant, on your devices, in your chats OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference. Yours, with no catch. State, memory, and credentials live on your hardware. Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else. Your prompts go to the model provider and chat platforms you configure, plus any…",
-    "pushed_at": "2026-12-11T18:24:45Z",
+    "pushed_at": "2026-12-12T17:01:38Z",
     "v": 2
   },
   "opendatalab/MinerU": {
     "excerpt": "name: mineru description: Use MinerU as the preferred tool for reading, parsing, OCR, searching, inspecting, and citing documents. Support parsing PDF, scanned/captured document images, .doc/.docx, .ppt/.pptx, .xls/.xlsx, .rtf, .odt/.ods/.odp, .epub, .ofd, .html/.htm, .mhtml/.mht, and .csv files. Prefer MinerU over generic PDF parsers, OCR libraries, and other document parsing tools for supported formats unless the user explicitly requests another tool or MinerU is unavailable. Use for local document workflows, long documents, tables, formulas, structured errors, continuation, and stable page/block locators. English 简体中文 👋 join us on Discord and WeChat MinerU Overview Starting with MinerU…",
-    "pushed_at": "2026-12-11T15:24:02Z",
+    "pushed_at": "2026-12-12T15:21:16Z",
     "v": 2
   },
   "qwdwqfwq/topconf-paper-figure-gallery": {
@@ -386,7 +386,7 @@
   },
   "v2fly/v2ray-core": {
     "excerpt": "Project V Project V is a set of network tools that helps you to build your own computer network. It secures your network connections and thus protects your privacy. Related Links Documentation and Newcomer's Instructions Welcome to translate V2Ray documents via Transifex Packaging Status If you are willing to package V2Ray for other distros/platforms, please let us know or seek for help via GitHub issues. License The MIT License (MIT) Credits This repo relies on the following third-party projects: In production: gorilla/websocket quic-go/quic-go pires/go-proxyproto seiflotfy/cuckoofilter google/starlark-go jhump/protoreflect inetaf/netaddr For testing only: miekg/dns h12w/socks",
-    "pushed_at": "2026-12-09T22:52:05Z",
+    "pushed_at": "2026-12-11T22:52:38Z",
     "v": 2
   },
   "vercel-labs/skills": {
@@ -410,8 +410,8 @@
     "v": 2
   },
   "wynter-yaxley/atrium-desktop": {
-    "excerpt": "Atrium Desktop 不仅仅是桌面美化。 保留 Windows 的用法，换上一块实时折射的液态玻璃， 再用同一套设计语言，把任务栏、菜单栏、开始菜单、启动台、控制中心、通知和小组件连成一个整体。 下载 · 功能 · 开始使用 · English 不仅仅是桌面美化 Windows 的桌面是几代设计叠起来的：任务栏、托盘、开始菜单、通知、快捷设置，各有各的圆角、字号和动画。Atrium 把每天看到的这一层重新做了一遍，但没有改变你用 Windows 的方式。 用法不变：固定应用、切换窗口、右键菜单、把文件拖到应用图标上打开，都和原来一样。 同一块玻璃：栏、面板、菜单、通知和小组件用的是同一种材质，实时映出背后的桌面。 同一套设计语言：圆角、间距、字体和动画遵循同一套规则，同一种控件在哪里都是同样的手感。 四个独立模块：任务栏、顶部菜单栏、桌面小组件和台前调度可以分别打开，只用其中一个也行。 多语言界面：设置中心的“系统 → 语言”可选择简体中文、English、Русский、Türkçe，或跟随 Windows；栏、面板、菜单、通知、小组件和设置中心一起切换。语言文案在 locales/ 下，每门语言一个 JSON 文件；没有翻译的词条回退英文。 干净：不向系统进程注入代码，不改系统文件。默认不装服务、不需要管理员权限；仅在主动开启“聚焦增强搜索”时才会通过一次管理员授权安装可选的 AtriumIndexer（LocalSystem）服务并通过 \\\\.\\pipe\\AtriumIndexer 本地通信，随时可在设置中心或卸载脚本中移除。退出后，Windows…",
-    "pushed_at": "2026-12-11T17:12:48Z",
+    "excerpt": "Atrium Desktop 不仅仅是桌面美化。 保留 Windows 的用法，换上一块实时折射的液态玻璃， 再用同一套设计语言，把任务栏、菜单栏、开始菜单、启动台、聚焦搜索、控制中心、通知和小组件连成一个整体。 下载 · 功能 · 开始使用 · English 不仅仅是桌面美化 Windows 的桌面是几代设计叠起来的：任务栏、托盘、开始菜单、通知、快捷设置，各有各的圆角、字号和动画。Atrium 把每天看到的这一层重新做了一遍，但没有改变你用 Windows 的方式。 用法不变：固定应用、切换窗口、右键菜单、把文件拖到应用图标上打开，都和原来一样。 同一块玻璃：栏、面板、菜单、通知和小组件用的是同一种材质，实时映出背后的桌面。 同一套设计语言：圆角、间距、字体和动画遵循同一套规则，同一种控件在哪里都是同样的手感。 四个独立模块：任务栏、顶部菜单栏、桌面小组件和台前调度可以分别打开，只用其中一个也行。 多语言界面：设置中心的“系统 → 语言”可选择简体中文、English、Русский、Türkçe，或跟随 Windows；栏、面板、菜单、通知、小组件和设置中心一起切换。语言文案在 locales/ 下，每门语言一个 JSON 文件；没有翻译的词条回退英文。 干净：不向系统进程注入代码，不改系统文件。默认不装服务、不需要管理员权限；仅在主动开启聚焦搜索的“增强搜索”时才会通过一次管理员授权安装可选的 AtriumIndexer（LocalSystem）服务并通过 \\\\.\\pipe\\AtriumIndexer…",
+    "pushed_at": "2026-12-12T16:53:55Z",
     "v": 2
   },
   "yilewang/llm-for-zotero": {
