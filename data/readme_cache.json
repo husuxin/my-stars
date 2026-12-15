@@ -41,12 +41,12 @@
   },
   "HKUDS/DeepTutor": {
     "excerpt": "DeepTutor: Lifelong Personalized Tutoring Features · Get Started · Explore · CLI · Ecosystem · Community 🤝 We're actively recruiting maintainers! See the Contributing Guide for the roles, requirements and how to apply. Sponsors & Partners Sponsors ModelGo is an AI API platform that provides unified access to mainstream models, including Claude, GPT, Gemini, and DeepSeek (40% off v4.1 Flash). Sign up and receive up to a $25 bonus when you top up. Partners Why am I seeing this? 📦 Releases [2026.12.12] v1.7.7 — Queue follow-ups, preview cited PDFs, and import Markdown or PDF text into notebooks. [2026.12.10] v1.7.6 — View knowledge-base figures in chat, edit Mastery Path sources, contribute…",
-    "pushed_at": "2026-12-14T16:56:25Z",
+    "pushed_at": "2026-12-15T12:37:06Z",
     "v": 2
   },
   "HKUDS/Vibe-Trading": {
     "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting · 3 Algorithmic Trading · 4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank , built with Game-Anything . 📰 News 2026-12-15 🔄 Duplex agent architecture and event-driven research — Web chat and vibe-trading duplex decouple…",
-    "pushed_at": "2026-12-14T14:46:53Z",
+    "pushed_at": "2026-12-15T12:56:19Z",
     "v": 2
   },
   "Ixiaohuihuihui/Tiny-Defect-Detection-for-PCB": {
@@ -96,12 +96,12 @@
   },
   "MetaCubeX/ClashMetaForAndroid": {
     "excerpt": "Clash Meta for Android A Graphical user interface of Clash.Meta for Android Feature Feature of Clash.Meta Requirement Android 5.0+ (minimum) Android 7.0+ (recommend) armeabi-v7a , arm64-v8a, x86 or x86_64 Architecture Build Update submodules Install OpenJDK 11, Android SDK, CMake and Golang Create local.properties in project root with (Optional) Custom app package name. Add the following configuration to local.properties. properties keystore.path=/path/to/keystore/file keystore.password= key.alias= key.password= bash ./gradlew app:assembleAlphaRelease Automation APP package name is com.github.metacubex.clash.meta Toggle Clash.Meta service status Send intent to activity…",
-    "pushed_at": "2026-12-12T09:40:15Z",
+    "pushed_at": "2026-12-15T16:44:57Z",
     "v": 2
   },
   "MisaZhu/ewokos": {
     "excerpt": "EwokOS Language: English 中文 EwokOS is a lightweight microkernel operating system built for edge computing in the AI era, adapted to a wide range of platforms: QEMU, Raspberry Pi families, x86, RISC-V, Qualcomm 8gen3, NVIDIA Jetson Orin Nano, handhelds, and more. EwokOS is not a fork or modification of Linux or any other existing OS — the kernel, user-space services, GUI/window system, and native C library (libewoksys) are all written from scratch for this project; only portable third-party libraries (zlib, wolfssl, FreeType, etc.) and the cross-toolchain runtime are bundled on top. The project combines a small kernel with a large user-space stack — core services, storage, graphics, an…",
-    "pushed_at": "2026-12-14T17:15:39Z",
+    "pushed_at": "2026-12-15T21:37:05Z",
     "v": 2
   },
   "MorvanZhou/agentup": {
@@ -126,7 +126,7 @@
   },
   "OpenByteInc/QuantDinger": {
     "excerpt": "English · 简体中文 · 繁體中文 · 日本語 · Deutsch · Français · Tiếng Việt Open-Source AI Quant Research Platform · Open Byte Inc. Research with AI → Build in Python → Backtest → Paper trade → Go live Try QuantDinger · Watch the demo · Quick install Desktop frontend · Mobile frontend · Codex plugin Sponsors Atlas Cloud AI inference sponsor Amazon Web Services Cloud infrastructure sponsor OpenAI Open-source development tooling sponsor NVIDIA Inception Quick start · Overview · Product tour · AI agents, MCP and CLI · Documentation · Community and support · Architecture Quick start Windows and macOS · Desktop launcher · Troubleshooting Install Docker Desktop · Windows · macOS Download launcher ZIP · SHA-256…",
-    "pushed_at": "2026-12-14T16:36:49Z",
+    "pushed_at": "2026-12-15T18:26:25Z",
     "v": 2
   },
   "RahulShagri/Interactive-Assembly-Line-Balancer": {
@@ -171,7 +171,7 @@
   },
   "Xiaoc7r/DOVideo-AI": {
     "excerpt": "DOVideo-AI 面向长视频内容理解的 Video Agent 上传视频，提出分析目标，获得带时间戳证据的结构化结论，并围绕同一视频继续追问。 项目预览 · 核心功能 · 系统流程 · 本地运行 · Infistar 接入 · 赞助 项目预览 视频工作台集中管理解析任务。选中视频后可手动选择分析模式，也可交给 Agent 自动判断。分析结果会展示结构化结论、时间戳证据、执行计划、阶段轨迹和质量评估，并支持结合历史上下文继续追问。 视频工作台 上传视频、管理解析任务 Agent 目标输入 选择分析模式，输入任务目标 更多界面截图 登录与注册 Agent 分析详情 核心功能 长视频处理天然是长耗时、高资源消耗、外部调用成本敏感的场景。DoVideoAI 的设计都围绕这一背景展开，可以概括为四层能力。 🎬 可靠的视频任务链路 把大文件上传与耗时的视频解析从请求主链路中剥离，提交即返回，不阻塞、不重复烧钱。 分片上传 + 断点续传 — 前端按 5 MB 分片，Redis 记录已完成分片，MinIO 保存合并后的视频，弱网中断后可从断点续传。 异步削峰 — RocketMQ 将视频解析移出请求线程，提交后立即返回任务 ID；任务按「媒体记录 + 分析目标 + 模式」隔离，同内容结果通过共享锁复用，避免重复消费和重复计算。 成本护栏 — 用户级与全局令牌桶限制 AI 请求速率；ASR 与模型调用采用有限次数的指数退避重试，兜底第三方网络抖动。 🧩 时序多模态 VideoContext 把语音、画面文字与时间戳融合成一份可检索、可校验的统一上下文。 双分支抽取 — FFmpeg…",
-    "pushed_at": "2026-12-14T13:57:37Z",
+    "pushed_at": "2026-12-15T12:04:28Z",
     "v": 2
   },
   "Yuan1z0825/nature-skills": {
@@ -221,7 +221,7 @@
   },
   "brycewang-stanford/Auto-Empirical-Research-Skills": {
     "excerpt": "Auto-Empirical Research Skills (AERS) 面向实证社会科学研究的 AI 智能体技能库 语言： English · 简体中文（默认） · 繁體中文 · 日本語 · 한국어 Stanford REAP × StatsPAI 由斯坦福大学 REAP 实证研究方法团队开发与维护 摘要 AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 catalog/skills.json 为准），覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格与图形、论文写作、同行评审与投稿等研究环节。 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游快照形式收录，并保留来源与许可证信息。与单纯的数量汇编不同，本库旗舰流程的行为由数值基准与行为评测加以检验：基准任务在每次运行时从原始数据重新计算标准答案，因此无法通过硬编码数值通过检验。 使用入口。 Skill 检索页支持按方法、研究阶段、编程语言与许可证筛选全部 skill；在终端执行 make quickstart 可输出同样的概览。各合集的完整描述见 docs/CONTENT_ZH.md；英文读者请参阅 README-en.md。 质量保证 计算引擎：StatsPAI 安装与使用 端到端研究流程 合集目录 文档结构与维护 项目历程 引用…",
-    "pushed_at": "2026-12-08T12:32:36Z",
+    "pushed_at": "2026-12-15T15:30:55Z",
     "v": 2
   },
   "coin-or/pulp": {
@@ -256,7 +256,7 @@
   },
   "f/prompts.chat": {
     "excerpt": "prompts.chat The world's largest open-source prompt library for AI Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more formerly known as Awesome ChatGPT Prompts 🌐 Browse Prompts • 📖 Read the Book • 📄 View on GitHub • 🚀 Self-Host 🏆 Featured in Forbes · 🎓 Referenced by Harvard , Columbia · 📄 40+ academic citations · ❤️ Most liked dataset on Hugging Face ⭐ 143k+ GitHub stars · 🏅 GitHub Staff Pick · 🚀 First prompt library (Dec 2022) Loved by AI pioneers: Greg Brockman (OpenAI Co-Founder) · Wojciech Zaremba (OpenAI Co-Founder) · Clement Delangue (Hugging Face CEO) · Thomas Dohmke (Former GitHub CEO) What is this? A curated collection of prompts for AI chat models. Originally created for…",
-    "pushed_at": "2026-12-14T09:30:28Z",
+    "pushed_at": "2026-12-15T07:03:39Z",
     "v": 2
   },
   "feiniaoyun/feiniaoyun": {
@@ -281,7 +281,7 @@
   },
   "google/or-tools": {
     "excerpt": "OR-Tools - Google Optimization Tools Google's software suite for combinatorial optimization. About OR-Tools Codemap Installation Quick Start Documentation Contributing License About OR-Tools Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems. The suite contains: Two constraint programming solver (CP* and CP-SAT). Two linear programming solvers (Glop and PDLP). Wrappers around commercial and other open source solvers, including mixed integer solvers (MPSolver and MathOpt). Bin packing, set covering, and knapsack algorithms. Algorithms for the Traveling Salesman Problem and Vehicle Routing Problem…",
-    "pushed_at": "2026-12-14T16:47:04Z",
+    "pushed_at": "2026-12-15T18:14:39Z",
     "v": 2
   },
   "greyhatguy007/Machine-Learning-Specialization-Coursera": {
@@ -311,7 +311,7 @@
   },
   "jlcodes99/cockpit-tools": {
     "excerpt": "Cockpit Tools English · Portuguese (BR) · 한국어 · 简体中文 一款通用的 AI IDE 账号管理工具，目前支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。 本工具旨在帮助用户高效管理多个 AI IDE 账号，支持一键切换、配额监控、自动唤醒与应用多开并行运行，助您充分利用不同账号的资源。 功能：一键切号 · 多账号管理 · 应用多开 · 配额监控 · 唤醒任务 · 插件联动 · GitHub Copilot 管理 · Windsurf 管理 · Kiro 管理 · Cursor 管理 · Grok CLI 管理 · CodeBuddy 管理 · CodeBuddy CN 管理 · Qoder / Qoder CN 管理 · Trae 套件管理 · Zed 管理 · ZCode 管理 WorkBuddy AI 国际版（macOS、Windows）：支持浏览器授权、本机或 JSON 导入、积分余额和桌面客户端切号。 Gemini 桌面版（仅 macOS）支持账号授权、额度和 AI 点数查询、切号和启动，以及账号备注的 JSON 导入和导出。 T3…",
-    "pushed_at": "2026-12-14T14:57:18Z",
+    "pushed_at": "2026-12-15T17:26:11Z",
     "v": 2
   },
   "kevin-wayne/algs4": {
@@ -326,7 +326,7 @@
   },
   "lbjlaq/Antigravity-Manager": {
     "excerpt": "Antigravity Tools 🚀 Professional Account Management & Protocol Proxy System for AI Services (v5.0.6) Antigravity Tools Multi-platform automation & multi-account matrix dispatch console Features • GUI Overview • Architecture • Installation • Integration 简体中文 Antigravity Tools is an all-in-one desktop application designed for developers and AI enthusiasts. It perfectly combines multi-account management, protocol conversion, and smart request scheduling to provide you with a stable, high-speed, and low-cost Local AI Relay Station. By leveraging this app, you can transform common Web Sessions (Google/Anthropic) into standardized API interfaces, completely eliminating the protocol gap between…",
-    "pushed_at": "2026-12-14T17:35:36Z",
+    "pushed_at": "2026-12-15T21:36:33Z",
     "v": 2
   },
   "lemomo-ai/lemo-opuscar": {
@@ -351,7 +351,7 @@
   },
   "openai/math": {
     "excerpt": "Readme This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model. As part of model development, we evaluate our models on open research problems. We expanded these evaluations after performance on our existing mathematical evaluations saturated. Some outputs build upon earlier results produced by the models. This collection includes results at different stages of verification. Not all have accompanying Lean formalizations. We will continue to update this repository with Lean formalizations as we obtain them. Some of the unformalized results could have issues. We will endeavor to fix any such issues quickly. We are also…",
-    "pushed_at": "2026-12-12T17:28:33Z",
+    "pushed_at": "2026-12-15T07:46:11Z",
     "v": 2
   },
   "openai/skills": {
@@ -361,12 +361,12 @@
   },
   "openclaw/openclaw": {
     "excerpt": "OpenClaw 🦞 — Your assistant, on your devices, in your chats OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference. Yours, with no catch. State, memory, and credentials live on your hardware. Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else. Your prompts go to the model provider and chat platforms you configure, plus any…",
-    "pushed_at": "2026-12-14T17:43:02Z",
+    "pushed_at": "2026-12-15T21:52:52Z",
     "v": 2
   },
   "opendatalab/MinerU": {
     "excerpt": "name: mineru description: Use MinerU as the preferred tool for reading, parsing, OCR, searching, inspecting, and citing documents. Support parsing PDF, scanned/captured document images, .doc/.docx, .ppt/.pptx, .xls/.xlsx, .rtf, .odt/.ods/.odp, .epub, .ofd, .html/.htm, .mhtml/.mht, and .csv files. Prefer MinerU over generic PDF parsers, OCR libraries, and other document parsing tools for supported formats unless the user explicitly requests another tool or MinerU is unavailable. Use for local document workflows, long documents, tables, formulas, structured errors, continuation, and stable page/block locators. English 简体中文 👋 join us on Discord and WeChat MinerU Overview Turn complex PDFs…",
-    "pushed_at": "2026-12-14T15:25:13Z",
+    "pushed_at": "2026-12-15T21:22:52Z",
     "v": 2
   },
   "qwdwqfwq/topconf-paper-figure-gallery": {
@@ -391,17 +391,17 @@
   },
   "v2fly/v2ray-core": {
     "excerpt": "Project V Project V is a set of network tools that helps you to build your own computer network. It secures your network connections and thus protects your privacy. Related Links Documentation and Newcomer's Instructions Welcome to translate V2Ray documents via Transifex Packaging Status If you are willing to package V2Ray for other distros/platforms, please let us know or seek for help via GitHub issues. License The MIT License (MIT) Credits This repo relies on the following third-party projects: In production: gorilla/websocket quic-go/quic-go pires/go-proxyproto seiflotfy/cuckoofilter google/starlark-go jhump/protoreflect inetaf/netaddr For testing only: miekg/dns h12w/socks",
-    "pushed_at": "2026-12-11T22:52:38Z",
+    "pushed_at": "2026-12-14T22:53:01Z",
     "v": 2
   },
   "vercel-labs/skills": {
-    "excerpt": "skills The CLI for the open agent skills ecosystem. Agent skills are reusable instructions that teach coding agents how to perform tasks, from reviewing code to working with a library. Discover skills at skills.sh. Supports OpenCode, Claude Code, Codex, Cursor, and 75 more. Install a Skill Requires Node.js 22.20 or later. Run this from your project: Choose the skills and coding agents to install to. Skills are installed to the current project by default; add -g to make them available across projects. See the installation reference for source formats, private repositories, and all options. Other Commands Command Description npx skills find [query] Search for skills npx skills install Restore…",
-    "pushed_at": "2026-12-14T05:31:53Z",
+    "excerpt": "skills CLI for the open agent skills ecosystem. Discover reusable agent instructions at skills.sh. Supports OpenCode, Claude Code, Codex, Cursor, and 75 more. Quick Start Requires Node.js >= 22.20. Install to the current project by default; pass -g for user-wide installs: Commands Command Description npx skills add Install skills from git repos, URLs, or local paths [npx skills find [query]](docs/commands.md#skills-find) Search for skills npx skills install Restore skills from skills-lock.json npx skills sync Sync skills from npm packages and package.json npx skills list List installed skills npx skills use @ Run one skill without installing npx skills check Check for updates and local…",
+    "pushed_at": "2026-12-15T10:31:32Z",
     "v": 2
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
     "excerpt": "Auto-claude-code-research-in-sleep (ARIS ⚔️🌙) · · · · · · · · 💬 Join Community · 🌱 *ARIS is a methodology, not a platform. What matters is the research workflow — take it wherever you go.* 💡 *Use ARIS as a skill-based workflow in Claude Code / Codex CLI / Cursor / Trae / Antigravity / GitHub Copilot CLI / OpenClaw / DeepSeek Harness — enjoy any way you like!* *The executor drives, an independent model (Codex MCP by default) reviews. Alternative model combinations, including ModelScope-hosted models, need no Claude or OpenAI API.* 📦 *Those are the skills installed directly. Want it in one command? ARIS also ships as a standalone CLI and as plugins:* · · · 🤝 SuperARIS — Your personal research…",
-    "pushed_at": "2026-12-14T06:20:38Z",
+    "pushed_at": "2026-12-15T06:31:35Z",
     "v": 2
   },
   "wesm/pydata-book": {
@@ -420,8 +420,8 @@
     "v": 2
   },
   "wynter-yaxley/atrium-desktop": {
-    "excerpt": "Atrium Desktop 不仅仅是桌面美化。 保留 Windows 的用法，换上一块实时折射的液态玻璃， 再用同一套设计语言，把任务栏、菜单栏、开始菜单、启动台、聚焦搜索、控制中心、通知和小组件连成一个整体。 下载 · 功能 · 开始使用 · English 不仅仅是桌面美化 Windows 的桌面是几代设计叠起来的：任务栏、托盘、开始菜单、通知、快捷设置，各有各的圆角、字号和动画。Atrium 把每天看到的这一层重新做了一遍，但没有改变你用 Windows 的方式。 用法不变：固定应用、切换窗口、右键菜单、把文件拖到应用图标上打开，都和原来一样。 同一块玻璃：栏、面板、菜单、通知和小组件用的是同一种材质，实时映出背后的桌面。 同一套设计语言：圆角、间距、字体和动画遵循同一套规则，同一种控件在哪里都是同样的手感。 四个独立模块：任务栏、顶部菜单栏、桌面小组件和台前调度可以分别打开，只用其中一个也行。 多语言界面：设置中心的“系统 → 语言”可选择简体中文、English、Русский、Türkçe，或跟随 Windows；栏、面板、菜单、通知、小组件和设置中心一起切换。语言文案在 locales/ 下，每门语言一个 JSON 文件；没有翻译的词条回退英文。 干净：不向系统进程注入代码，不改系统文件。默认不装服务、不需要管理员权限；仅在主动开启聚焦搜索的“增强搜索”时才会通过一次管理员授权安装可选的 AtriumIndexer（LocalSystem）服务并通过 \\\\.\\pipe\\AtriumIndexer…",
-    "pushed_at": "2026-12-14T00:16:06Z",
+    "excerpt": "Atrium Desktop 不仅仅是桌面美化。 保留 Windows 的用法，换上一块实时折射的液态玻璃， 再用同一套设计语言，把任务栏、菜单栏、开始菜单、启动台、聚焦搜索、控制中心、通知和小组件连成一个整体。 下载 · 功能 · 开始使用 · English 设计规范 · Design Guidelines · 控件库 · Control Library 不仅仅是桌面美化 Windows 的桌面是几代设计叠起来的：任务栏、托盘、开始菜单、通知、快捷设置，各有各的圆角、字号和动画。Atrium 把每天看到的这一层重新做了一遍，但没有改变你用 Windows 的方式。 用法不变：固定应用、切换窗口、右键菜单、把文件拖到应用图标上打开，都和原来一样。 同一块玻璃：栏、面板、菜单、通知和小组件用的是同一种材质，实时映出背后的桌面。 同一套设计语言：圆角、间距、字体和动画遵循同一套规则，同一种控件在哪里都是同样的手感。 四个独立模块：任务栏、顶部菜单栏、桌面小组件和台前调度可以分别打开，只用其中一个也行。 多语言界面：设置中心的“系统 → 语言”可选择简体中文、English、Русский、Türkçe，或跟随 Windows；栏、面板、菜单、通知、小组件和设置中心一起切换。语言文案在 locales/ 下，每门语言一个 JSON 文件；没有翻译的词条回退英文。 干净：不向系统进程注入代码，不改系统文件。默认不装服务、不需要管理员权限；仅在主动开启聚焦搜索的“增强搜索”时才会通过一次管理员授权安装可选的 AtriumIndexer（LocalSystem）服务并通过…",
+    "pushed_at": "2026-12-15T14:32:29Z",
     "v": 2
   },
   "yilewang/llm-for-zotero": {
