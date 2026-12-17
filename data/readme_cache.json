@@ -41,12 +41,12 @@
   },
   "HKUDS/DeepTutor": {
     "excerpt": "DeepTutor: Lifelong Personalized Tutoring Features · Get Started · Explore · CLI · Ecosystem · Community 🤝 We're actively recruiting maintainers! See the Contributing Guide for the roles, requirements and how to apply. Sponsors & Partners Sponsors ModelGo is an AI API platform that provides unified access to mainstream models, including Claude, GPT, Gemini, and DeepSeek (40% off v4.1 Flash). Sign up and receive up to a $25 bonus when you top up. Partners Why am I seeing this? 📦 Releases [2026.12.12] v1.7.7 — Queue follow-ups, preview cited PDFs, and import Markdown or PDF text into notebooks. [2026.12.10] v1.7.6 — View knowledge-base figures in chat, edit Mastery Path sources, contribute…",
-    "pushed_at": "2026-12-16T13:04:33Z",
+    "pushed_at": "2026-12-17T06:57:42Z",
     "v": 2
   },
   "HKUDS/Vibe-Trading": {
-    "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting · 3 Algorithmic Trading · 4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank , built with Game-Anything . 📰 News 2026-12-16 🔔 Background alerts, report exports and portfolio history — With the server running, task notifications…",
-    "pushed_at": "2026-12-16T11:56:25Z",
+    "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting · 3 Algorithmic Trading · 4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank , built with Game-Anything . 📰 News 2026-12-17 📊 Portfolio, Research Lab and broker checks — Compare accounts and ask the Agent why a holding’s weight…",
+    "pushed_at": "2026-12-17T03:50:11Z",
     "v": 2
   },
   "Ixiaohuihuihui/Tiny-Defect-Detection-for-PCB": {
@@ -101,7 +101,7 @@
   },
   "MisaZhu/ewokos": {
     "excerpt": "EwokOS Language: English 中文 EwokOS is a lightweight microkernel operating system built for edge computing in the AI era, adapted to a wide range of platforms: QEMU, Raspberry Pi families, x86, RISC-V, Qualcomm 8gen3, NVIDIA Jetson Orin Nano, handhelds, and more. EwokOS is not a fork or modification of Linux or any other existing OS — the kernel, user-space services, GUI/window system, and native C library (libewoksys) are all written from scratch for this project; only portable third-party libraries (zlib, wolfssl, FreeType, etc.) and the cross-toolchain runtime are bundled on top. The project combines a small kernel with a large user-space stack — core services, storage, graphics, an…",
-    "pushed_at": "2026-12-16T13:12:28Z",
+    "pushed_at": "2026-12-16T21:19:21Z",
     "v": 2
   },
   "MorvanZhou/agentup": {
@@ -126,7 +126,7 @@
   },
   "OpenByteInc/QuantDinger": {
     "excerpt": "English · 简体中文 · 繁體中文 · 日本語 · Deutsch · Français · Tiếng Việt Open-Source AI Quant Research Platform · Open Byte Inc. Research with AI → Build in Python → Backtest → Paper trade → Go live Try QuantDinger · Watch the demo · Quick install Desktop frontend · Mobile frontend · Codex plugin Sponsors Atlas Cloud AI inference sponsor Amazon Web Services Cloud infrastructure sponsor OpenAI Open-source development tooling sponsor NVIDIA Inception Quick start · Overview · Product tour · AI agents, MCP and CLI · Documentation · Community and support · Architecture Quick start Windows and macOS · Desktop launcher · Troubleshooting Install Docker Desktop · Windows · macOS Download launcher ZIP · SHA-256…",
-    "pushed_at": "2026-12-16T13:20:54Z",
+    "pushed_at": "2026-12-17T07:38:19Z",
     "v": 2
   },
   "RahulShagri/Interactive-Assembly-Line-Balancer": {
@@ -171,17 +171,17 @@
   },
   "Xiaoc7r/DOVideo-AI": {
     "excerpt": "DOVideo-AI 面向长视频内容理解的 Video Agent 上传视频，提出分析目标，获得带时间戳证据的结构化结论，并围绕同一视频继续追问。 项目预览 · 核心功能 · 系统流程 · 本地运行 · Infistar 接入 · 赞助 项目预览 视频工作台集中管理解析任务。选中视频后可手动选择分析模式，也可交给 Agent 自动判断。分析结果会展示结构化结论、时间戳证据、执行计划、阶段轨迹和质量评估，并支持结合历史上下文继续追问。 视频工作台 上传视频、管理解析任务 Agent 目标输入 选择分析模式，输入任务目标 更多界面截图 登录与注册 Agent 分析详情 核心功能 长视频处理天然是长耗时、高资源消耗、外部调用成本敏感的场景。DoVideoAI 的设计都围绕这一背景展开，可以概括为四层能力。 🎬 可靠的视频任务链路 把大文件上传与耗时的视频解析从请求主链路中剥离，提交即返回，不阻塞、不重复烧钱。 分片上传 + 断点续传 — 前端按 5 MB 分片，Redis 记录已完成分片，MinIO 保存合并后的视频，弱网中断后可从断点续传。 异步削峰 — RocketMQ 将视频解析移出请求线程，提交后立即返回任务 ID；任务按「媒体记录 + 分析目标 + 模式」隔离，同内容结果通过共享锁复用，避免重复消费和重复计算。 成本护栏 — 用户级与全局令牌桶限制 AI 请求速率；ASR 与模型调用采用有限次数的指数退避重试，兜底第三方网络抖动。 🧩 时序多模态 VideoContext 把语音、画面文字与时间戳融合成一份可检索、可校验的统一上下文。 双分支抽取 — FFmpeg…",
-    "pushed_at": "2026-12-15T12:04:28Z",
+    "pushed_at": "2026-12-16T14:38:17Z",
     "v": 2
   },
   "Yuan1z0825/nature-skills": {
     "excerpt": "在线网站 · 立即安装 · 快速开始 · 技能索引 · 其他安装 · 贡献方式 · English Nature Skills 网页版：内置 Nature Polishing（论文润色）与 Nature Figure（科研绘图）核心功能，访问地址 nature-skills 面向全球 AI 学者收录可复用科研技能，强调真实问题解决、可验证工作流与可直接使用的科研产物。 1. 项目发起人与运营信息 1.1 创始人介绍 1.2 自营 GPT / Claude 代充与成品号 1.3 知识星球 1.4 商务合作 2. Skills 主要开发者 3. 项目理念与社区 4. 快速开始 5. 安装 5.1 npx skills 安装方式 5.2 Claude Code 安装方式 5.3 Codex 安装方式 5.4 Chatbox 安装与使用 5.5 其他 Agent 场景 6. 技能索引 7. 贡献与开发 8. Star 历史 项目发起人与运营信息 1.1 创始人介绍 大家好，我是 nature-skills 的创立者袁一哲。感谢大家持续关注本项目。我们在抖音更新了许多视频教程，大家可以根据名称检索查看，希望能够真正帮助到科研工作。目前正在寻找工作，欢迎添加下方二维码与我取得联系。 1.2 自营 GPT / Claude 代充与成品号 严格筛选渠道商，提供完全正规的充值渠道与服务。欢迎访问 Nature AI 充值卡网（已上线plus一年代充，Pro5x，20x等等）： Nature AI 充值卡网 扫码添加微信客服 1.3 知识星球 知识星球名称：Nature Skills…",
-    "pushed_at": "2026-12-16T02:22:29Z",
+    "pushed_at": "2026-12-17T02:23:04Z",
     "v": 2
   },
   "ZhuLinsen/daily_stock_analysis": {
     "excerpt": "📈 股票智能分析系统 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 产品预览 · 功能特性 · 快速开始 · 推送效果 · 文档中心 · 完整指南 简体中文 English 繁體中文 [!TIP] 🔎 不知道选哪只股？ 开源选股 AlphaSift 每日选股+策略跟踪 → 免安装在线看今日选股 💖 赞助商 (Sponsors) 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型，支持大陆正规商务合作。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障 ；单笔充值 US$20 解锁 GPT 0.015x ， US$50 解锁 Claude 0.03x 。 专属链接注册 100+ 模型 $5 包月，Claude 1.9 折、GPT 0.9 折、DeepSeek 5.8 折，首充立减 20%。 专属链接注册 🖥️ 产品预览 点击动图查看完整演示 ✨ 功能特性 能力 覆盖内容 AI 决策报告 核心结论、评分、趋势、买卖点位、风险警报、催化因素、操作检查清单 多市场数据聚合 覆盖 A股、港股、美股、日股、韩股、台股、澳股（ASX）和 ETF，支持行情、K 线、技术指标、新闻、公告、基本面与报告辅助数据；不同市场的数据源和能力边界见 市场支持边界 Web / 桌面工作台…",
-    "pushed_at": "2026-12-13T15:44:59Z",
+    "pushed_at": "2026-12-17T00:59:25Z",
     "v": 2
   },
   "aa1143/NamiGPT": {
@@ -219,9 +219,19 @@
     "pushed_at": "2024-03-15T08:48:48Z",
     "v": 2
   },
+  "bojieli/ai-agent-book": {
+    "excerpt": "深入理解 AI Agent：设计原理与工程实践 中文 ← 当前 · English · Español · Bahasa Indonesia · العربية · 繁體中文（台灣） · Русский · Tiếng Việt · தமிழ் · 日本語 · Türkçe · 한국어 · Magyar · עברית · Português (Brasil) · Монгол 📥 下载 PDF / EPUB（推荐）— 推荐使用 PDF / EPUB 离线阅读，排版最佳；也可在线阅读（支持多语言切换、章节折叠、高亮与笔记，每次推送自动更新）。 Agent = LLM + 上下文 + 工具——本书围绕这个核心公式，用 10 章把 AI Agent 从原理讲到工程实战。全书正文、配图、111 个配套实验全部开源，欢迎亲手把实验跑一遍。 📚 姊妹篇《深入理解 AI Infra：量化分析与系统设计》已开源发布，欢迎阅读：github.com/bojieli/ai-infra-book 要开发好基于模型的应用，还需要理解这类应用赖以运行的基础设施。姊妹篇讨论的就是支撑模型训练与推理的 AI Infra：参数和上下文状态存在哪里，计算怎样执行，多个加速器怎样协作。 📢 2.0 和 3.0 版变更（相较 1.4 版）：本仓库书稿版本已由 1.4 升级为 2.0 和 3.0。2.0 和 3.0 版将原第四章中的“异步交互”部分与原第九章中关于“多模态 Agent”的内容合并，重组为新的第六章“交互：观察与动作空间的扩展”。原第六章“Agent…",
+    "pushed_at": "2026-12-16T04:07:42Z",
+    "v": 2
+  },
+  "bojieli/ai-infra-book": {
+    "excerpt": "深入理解 AI Infra：量化分析与系统设计 简体中文 · English · 繁體中文 · Русский — community edition [!TIP] 下载与阅读 · 格式与版本说明 - 简体中文（原版，作者 @bojieli）：PDF · EPUB · 在线阅读 - English（社区翻译，@tg1482）: PDF · EPUB · Read online - 繁體中文（社区翻译，@edward821220）：PDF · EPUB · 線上閱讀 - Русский — community edition, @ilkruglov: PDF · EPUB · Онлайн-чтение · О переводе 《深入理解 AI Infra》是 GitHub 上获得 50k+ Star 的《深入理解 AI Agent：设计原理与工程实践》的姊妹篇。 写完《深入理解 AI Agent》后，在与读者交流的过程中，我越来越感到：要开发好基于模型的应用，还需要理解它赖以运行的基础设施。大多数软件工程师不必亲自开发操作系统、编译器和芯片，却仍要学习操作系统、编译原理和计算机体系结构，因为申请内存、读取文件、调用函数，背后都有资源与时间代价。基于模型开发应用也是如此。延迟相差几倍，产品体验就可能完全不同；成本相差一个数量级，能够支撑的商业模式也随之改变。 更深层的变化是编程抽象的上移：从操作系统到模型上下文。传统的操作系统、编译器和硬件要为事先未知的各种程序提供通用能力，系统优化总要在可编程性与性能之间取舍。如今 LLM…",
+    "pushed_at": "2026-12-04T13:31:23Z",
+    "v": 2
+  },
   "brycewang-stanford/Auto-Empirical-Research-Skills": {
     "excerpt": "Auto-Empirical Research Skills (AERS) 面向实证社会科学研究的 AI 智能体技能库 语言： English · 简体中文（默认） · 繁體中文 · 日本語 · 한국어 Stanford REAP × StatsPAI 由斯坦福大学 REAP 实证研究方法团队开发与维护 摘要 AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 catalog/skills.json 为准），覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格与图形、论文写作、同行评审与投稿等研究环节。 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游快照形式收录，并保留来源与许可证信息。与单纯的数量汇编不同，本库旗舰流程的行为由数值基准与行为评测加以检验：基准任务在每次运行时从原始数据重新计算标准答案，因此无法通过硬编码数值通过检验。 使用入口。 Skill 检索页支持按方法、研究阶段、编程语言与许可证筛选全部 skill；在终端执行 make quickstart 可输出同样的概览。各合集的完整描述见 docs/CONTENT_ZH.md；英文读者请参阅 README-en.md。 质量保证 计算引擎：StatsPAI 安装与使用 端到端研究流程 合集目录 文档结构与维护 项目历程 引用…",
-    "pushed_at": "2026-12-16T04:47:07Z",
+    "pushed_at": "2026-12-17T06:10:54Z",
     "v": 2
   },
   "coin-or/pulp": {
@@ -281,7 +291,7 @@
   },
   "google/or-tools": {
     "excerpt": "OR-Tools - Google Optimization Tools Google's software suite for combinatorial optimization. About OR-Tools Codemap Installation Quick Start Documentation Contributing License About OR-Tools Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems. The suite contains: Two constraint programming solver (CP* and CP-SAT). Two linear programming solvers (Glop and PDLP). Wrappers around commercial and other open source solvers, including mixed integer solvers (MPSolver and MathOpt). Bin packing, set covering, and knapsack algorithms. Algorithms for the Traveling Salesman Problem and Vehicle Routing Problem…",
-    "pushed_at": "2026-12-15T18:14:39Z",
+    "pushed_at": "2026-12-17T00:54:40Z",
     "v": 2
   },
   "greyhatguy007/Machine-Learning-Specialization-Coursera": {
@@ -296,7 +306,7 @@
   },
   "hiyouga/LlamaFactory": {
     "excerpt": "Used by Amazon, NVIDIA, Aliyun, etc. Check our new open-source project — 🐧 PenguinHarness: Local-first multi-agent app development platform - create, fine-tune, deploy AI apps automatically! Follow us and give us a star ⭐: Supporters ❤️ Warp, the agentic terminal for developers Available for MacOS, Linux, & Windows Easily fine-tune 100+ large language models with zero-code CLI and Web UI 👋 Join our WeChat and NPU user groups. \\ English [中文 \\] Fine-tuning a large language model can be easy as... Start local training: Please refer to usage Start cloud training: Colab (free): PAI-DSW (free trial): AMD GPU Cloud (free credits): Read technical notes: Documentation (WIP): Documentation (AMD GPU)…",
-    "pushed_at": "2026-12-11T10:27:04Z",
+    "pushed_at": "2026-12-17T06:34:05Z",
     "v": 2
   },
   "imraywang/ray-sticker-shop": {
@@ -311,7 +321,7 @@
   },
   "jlcodes99/cockpit-tools": {
     "excerpt": "Cockpit Tools English · Portuguese (BR) · 한국어 · 简体中文 一款通用的 AI IDE 账号管理工具，目前支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。 本工具旨在帮助用户高效管理多个 AI IDE 账号，支持一键切换、配额监控、自动唤醒与应用多开并行运行，助您充分利用不同账号的资源。 功能：一键切号 · 多账号管理 · 应用多开 · 配额监控 · 唤醒任务 · 插件联动 · GitHub Copilot 管理 · Windsurf 管理 · Kiro 管理 · Cursor 管理 · Grok CLI 管理 · CodeBuddy 管理 · CodeBuddy CN 管理 · Qoder / Qoder CN 管理 · Trae 套件管理 · Zed 管理 · ZCode 管理 WorkBuddy AI 国际版（macOS、Windows）：支持浏览器授权、本机或 JSON 导入、积分余额和桌面客户端切号。 Gemini 桌面版（仅 macOS）支持账号授权、额度和 AI 点数查询、切号和启动，以及账号备注的 JSON 导入和导出。 T3…",
-    "pushed_at": "2026-12-16T09:43:06Z",
+    "pushed_at": "2026-12-16T16:51:36Z",
     "v": 2
   },
   "kevin-wayne/algs4": {
@@ -326,12 +336,17 @@
   },
   "lbjlaq/Antigravity-Manager": {
     "excerpt": "Antigravity Tools 🚀 Professional Account Management & Protocol Proxy System for AI Services (v5.0.6) Antigravity Tools Multi-platform automation & multi-account matrix dispatch console Features • GUI Overview • Architecture • Installation • Integration 简体中文 Antigravity Tools is an all-in-one desktop application designed for developers and AI enthusiasts. It perfectly combines multi-account management, protocol conversion, and smart request scheduling to provide you with a stable, high-speed, and low-cost Local AI Relay Station. By leveraging this app, you can transform common Web Sessions (Google/Anthropic) into standardized API interfaces, completely eliminating the protocol gap between…",
-    "pushed_at": "2026-12-16T11:36:04Z",
+    "pushed_at": "2026-12-17T07:38:31Z",
     "v": 2
   },
   "lemomo-ai/lemo-opuscar": {
     "excerpt": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lemomo-ai/lemo-opuscar · by Lemomo (@lemomo_ai) [!IMPORTANT] This release was audited and improved with Claude Fable 5.2. Built for Claude. Claude Fable, Opus and Sonnet all work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New 2026-11-26 · 20,000 stars, thank you! A new thank-you film, *Twenty Thousand Dominoes*: one domino for every star, built in Blender from Python. Watch it ↓…",
     "pushed_at": "2026-11-26T09:48:06Z",
+    "v": 2
+  },
+  "manyouma/RobotIntelli_sztu": {
+    "excerpt": "机器人与具身技能技术 欢迎来到深圳技术大学 IBW0009机器人与具身技能技术 （AI微专业） 的课程主页! 课程通知 [2026-3-6] 课程网站发布。 Archived News - [2026-3-6] 课程网站发布。 课程信息 项目 细节 教师 马漫游 助理教授, 深圳技术大学 人工智能学院 Email: mamanyou@sztu.edu.cn 办公室: Room 1717, C1 (人工智能学院) 答疑时间: 周一 2:00 pm - 3:00 pm 时间 周六第三、四、五节 (10:15–12:25) 学分 3 评分 出勤: 10% ; 实验报告: 50% ; 课程汇报: 10% ; 课程项目或论文: 30% 课程资料 周 课程序号 理论课程 实验内容 01 (3月7日) 第1讲 具身智能基础幻灯片 强化学习基础 幻灯片 OpenAI Gym入门 实验 02 (3月14日) 第2讲 状态价值与贝尔曼方程 幻灯片 冰冻湖环境 I 实验 03 (3月21日) 第3讲 贝尔曼最优方程 幻灯片 冰冻湖环境 II 实验 04 (3月28日) 第4讲 价值迭代与策略迭代 幻灯片 冰冻湖环境 III 实验 05 (4月4日) 放假 06 (4月11日) 第5讲 蒙特卡洛方法 幻灯片 冰冻湖环境 IV 实验 07 (4月18日) 第6讲 随机近似算法 幻灯片 神经网络入门 实验 08 (4月25日) 第7讲 时序差分方法 幻灯片 CarPole环境 实验 09 (5月2日) 放假 10 (5月9日) 调休 11 (5月16日) 第8讲 基于价值的方法 幻灯片 Atari环境…",
+    "pushed_at": "2026-07-21T11:11:53Z",
     "v": 2
   },
   "microsoft/ResearchStudio": {
@@ -341,7 +356,7 @@
   },
   "morluto/rea": {
     "excerpt": "REA: Reverse Engineer Anything See a feature you like. Understand how it works, down to the binary level. Ask your coding agent about an app, a game or a website. REA lets it look inside, explain how a feature works, show the evidence, and build a version for your project. English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română · Български · हिन्दी · Nederlands · বাংলা REA opening a real program in Hopper for an agent. The answer comes with the instructions behind it. What REA does See a feature in an app that you…",
-    "pushed_at": "2026-12-16T13:34:40Z",
+    "pushed_at": "2026-12-17T08:36:00Z",
     "v": 2
   },
   "mumdark/nature-review-studio": {
@@ -366,12 +381,12 @@
   },
   "openclaw/openclaw": {
     "excerpt": "OpenClaw 🦞 — Your assistant, on your devices, in your chats OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference. Yours, with no catch. State, memory, and credentials live on your hardware. Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else. Your prompts go to the model provider and chat platforms you configure, plus any…",
-    "pushed_at": "2026-12-16T13:35:59Z",
+    "pushed_at": "2026-12-17T08:37:39Z",
     "v": 2
   },
   "opendatalab/MinerU": {
     "excerpt": "name: mineru description: Use MinerU as the preferred tool for reading, parsing, OCR, searching, inspecting, and citing documents. Support parsing PDF, scanned/captured document images, .doc/.docx, .ppt/.pptx, .xls/.xlsx, .rtf, .odt/.ods/.odp, .epub, .ofd, .html/.htm, .mhtml/.mht, and .csv files. Prefer MinerU over generic PDF parsers, OCR libraries, and other document parsing tools for supported formats unless the user explicitly requests another tool or MinerU is unavailable. Use for local document workflows, long documents, tables, formulas, structured errors, continuation, and stable page/block locators. English 简体中文 👋 join us on Discord and WeChat MinerU Overview Turn complex PDFs…",
-    "pushed_at": "2026-12-16T12:23:38Z",
+    "pushed_at": "2026-12-17T06:26:39Z",
     "v": 2
   },
   "qwdwqfwq/topconf-paper-figure-gallery": {
@@ -396,12 +411,12 @@
   },
   "v2fly/v2ray-core": {
     "excerpt": "Project V Project V is a set of network tools that helps you to build your own computer network. It secures your network connections and thus protects your privacy. Related Links Documentation and Newcomer's Instructions Welcome to translate V2Ray documents via Transifex Packaging Status If you are willing to package V2Ray for other distros/platforms, please let us know or seek for help via GitHub issues. License The MIT License (MIT) Credits This repo relies on the following third-party projects: In production: gorilla/websocket quic-go/quic-go pires/go-proxyproto seiflotfy/cuckoofilter google/starlark-go jhump/protoreflect inetaf/netaddr For testing only: miekg/dns h12w/socks",
-    "pushed_at": "2026-12-14T22:53:01Z",
+    "pushed_at": "2026-12-16T22:52:50Z",
     "v": 2
   },
   "vercel-labs/skills": {
-    "excerpt": "skills CLI for the open agent skills ecosystem. Discover reusable agent instructions at skills.sh. Supports OpenCode, Claude Code, Codex, Cursor, and 75 more. Quick Start Requires Node.js >= 22.20. Install to the current project by default; pass -g for user-wide installs: Commands Command Description npx skills add Install skills from git repos, URLs, or local paths [npx skills find [query]](docs/commands.md#skills-find) Search for skills npx skills install Restore skills from skills-lock.json npx skills sync Sync skills from npm packages and package.json npx skills list List installed skills npx skills use @ Run one skill without installing npx skills check Check for updates and local…",
-    "pushed_at": "2026-12-16T04:44:06Z",
+    "excerpt": "skills CLI for the open agent skills ecosystem. Discover reusable agent instructions at skills.sh. Supports OpenCode, Claude Code, Codex, Cursor, and 74 more. Quick Start Requires Node.js >= 22.20. Install to the current project by default; pass -g for user-wide installs: Commands Command Description npx skills add Install skills from git repos, URLs, or local paths [npx skills find [query]](docs/commands.md#skills-find) Search for skills npx skills install Restore skills from skills-lock.json npx skills sync Sync skills from npm packages and package.json npx skills list List installed skills npx skills use @ Run one skill without installing npx skills check Check for updates and local…",
+    "pushed_at": "2026-12-17T05:11:03Z",
     "v": 2
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
@@ -412,6 +427,11 @@
   "wesm/pydata-book": {
     "excerpt": "Python for Data Analysis, 3rd Edition Materials and IPython notebooks for \"Python for Data Analysis, 3rd Edition\" by Wes McKinney, published by O'Reilly Media. Book content including updates and errata fixes can be found for free on my website. Buy the book on Amazon Follow Wes on Twitter: Setup Instructions Option 1: Using uv (Recommended) uv is a fast Python package installer and resolver. To get started: Install uv if you haven't already: Start Jupyter Notebook with all dependencies: That's it! uv will automatically create a virtual environment and install all required packages from pyproject.toml. Option 2: Using Conda Create a new conda environment: Install dependencies: Start Jupyter…",
     "pushed_at": "2025-10-17T13:19:14Z",
+    "v": 2
+  },
+  "wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes": {
+    "excerpt": "🚀 立即在线阅读 🤖 《强化学习中的数学原理》-个人笔记与思考总结 理解强化学习的数学原理，并通过实例深入掌握核心算法 🎯 笔记介绍 本笔记是对赵世钰老师所著《强化学习中的数学原理》的个人思考与总结，笔者将其做成了网页模式，方便大家随时随地在掌上设备阅读。在此基础上，我还补充了对书中核心算法的实现，以便读者能获得更直观的理解。书中首先从基础概念入手，讲解Bellman公式和Bellman最优公式，接着扩展到基于模型（model-based）和无模型（model-free）的强化学习算法，最终推广到基于函数逼近的强化学习算法。若读者在强化学习方面没有背景知识，只需具备一定的线性代数和概率论基础即可阅读本书。而对于已有一些强化学习知识背景的读者，本笔记则可以帮助深入理解相关问题。 📖 内容导航 章节 关键内容 状态 前言 本笔记的缘起、背景及阅读建议 ✅ 第一章 基本概念 强化学习的基本概念 ✅ 第二章 状态值与贝尔曼方程 回报、状态值、Bellman方程 ✅ 第三章 最优状态值与贝尔曼最优方程 最优状态值、最优策略、Bellman最优方程 ✅ 第四章 值迭代与策略迭代 值迭代算法、策略迭代算法、截断策略迭代算法 ✅ 第五章 蒙特卡罗方法 MC Basic、MC Exploring Starts、MC-Greedy ✅ 第六章 随机近似算法 Robbins-Monro算法、Dvoretzky定理、随机梯度下降 ✅ 第七章 时序差分算法 Sarsa、n步Sarsa、Q-learning、 Off-policy、On-policy ✅ 第八章 值函数方法…",
+    "pushed_at": "2026-06-11T04:14:01Z",
     "v": 2
   },
   "wrong-nebula/sculta": {
@@ -426,12 +446,12 @@
   },
   "wynter-yaxley/atrium-desktop": {
     "excerpt": "Atrium Desktop 不仅仅是桌面美化。 保留 Windows 的用法，换上一块实时折射的液态玻璃， 再用同一套设计语言，把任务栏、菜单栏、开始菜单、启动台、聚焦搜索、控制中心、通知和小组件连成一个整体。 下载 · 功能 · 开始使用 · English 设计规范 · Design Guidelines · 控件库 · Control Library 不仅仅是桌面美化 Windows 的桌面是几代设计叠起来的：任务栏、托盘、开始菜单、通知、快捷设置，各有各的圆角、字号和动画。Atrium 把每天看到的这一层重新做了一遍，但没有改变你用 Windows 的方式。 用法不变：固定应用、切换窗口、右键菜单、把文件拖到应用图标上打开，都和原来一样。 同一块玻璃：栏、面板、菜单、通知和小组件用的是同一种材质，实时映出背后的桌面。 同一套设计语言：圆角、间距、字体和动画遵循同一套规则，同一种控件在哪里都是同样的手感。 四个独立模块：任务栏、顶部菜单栏、桌面小组件和台前调度可以分别打开，只用其中一个也行。 多语言界面：设置中心的“系统 → 语言”可选择简体中文、English、Русский、Türkçe，或跟随 Windows；栏、面板、菜单、通知、小组件和设置中心一起切换。语言文案在 locales/ 下，每门语言一个 JSON 文件；没有翻译的词条回退英文。 干净：不向系统进程注入代码，不改系统文件。默认不装服务、不需要管理员权限；仅在主动开启聚焦搜索的“增强搜索”时才会通过一次管理员授权安装可选的 AtriumIndexer（LocalSystem）服务并通过…",
-    "pushed_at": "2026-12-15T14:32:29Z",
+    "pushed_at": "2026-12-17T08:20:30Z",
     "v": 2
   },
   "yilewang/llm-for-zotero": {
     "excerpt": "LLM-for-Zotero: A Research Agent System for your Zotero Library LLM-for-Zotero brings Large Language Models into the Zotero reader, so you can ask questions, summarize papers, inspect figures, compare sources, and save notes without leaving your library. It works with standard API providers, local OpenAI-compatible models, WebChat, Codex App-Server, and Claude Code. website: LLM-for-Zotero Documentation: Chinese Demo Video At a Glance Quick Start What's New Configuration Demos File-Based Notes Agent Mode Skills General Web Search WebChat Setup Codex Setup Claude Code Setup MinerU PDF Parsing Privacy and Data Flow Roadmap FAQ Contributing Community Plugins At a Glance Chat with the current…",
-    "pushed_at": "2026-12-15T22:32:03Z",
+    "pushed_at": "2026-12-17T03:44:34Z",
     "v": 2
   },
   "yrui-cmd/cell_su7": {
