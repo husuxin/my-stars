@@ -6,7 +6,7 @@
   },
   "521xueweihan/HelloGitHub": {
     "excerpt": "分享 GitHub 上有趣、入门级的开源项目。 兴趣是最好的老师，HelloGitHub 帮你找到开源的乐趣！ 简介 HelloGitHub 分享 GitHub 上有趣、入门级的开源项目。每月 28 号以月刊的形式更新发布，内容包括：有趣、入门级的开源项目、开源书籍、实战项目、企业级项目等，让你用很短时间感受到开源的魅力，爱上开源！ 内容 获得更好的阅读体验 官网 或 HelloGitHub 公众号 欢迎推荐或自荐项目成为 HelloGitHub 的贡献者 赞助 UCloud 聚合200+主流大模型 OpenIM 开源IM力争No.1 OfoxAI 100+ 模型官方直连不掉线 SerpApi AI Agent 实时搜索数据 API RustFS 高性能 S3 兼容对象存储 声明 本作品采用 署名-非商业性使用-禁止演绎 4.0 国际 进行许可。 联系我",
-    "pushed_at": "2026-11-27T12:50:49Z",
+    "pushed_at": "2026-12-28T00:13:20Z",
     "v": 2
   },
   "Adkid-Zephyr/anti-defensive-writing-Skill": {
@@ -41,12 +41,12 @@
   },
   "HKUDS/DeepTutor": {
     "excerpt": "DeepTutor: Lifelong Personalized Tutoring Features · Get Started · Explore · CLI · Ecosystem · Community 🤝 We're actively recruiting maintainers! See the Contributing Guide for the roles, requirements and how to apply. Sponsors & Partners Sponsors ModelGo is an AI API platform that provides unified access to mainstream models, including Claude, GPT, Gemini, and DeepSeek (40% off v4.1 Flash). Sign up and receive up to a $25 bonus when you top up. Partners Why am I seeing this? 📦 Releases [2026.12.12] v1.7.7 — Queue follow-ups, preview cited PDFs, and import Markdown or PDF text into notebooks. [2026.12.10] v1.7.6 — View knowledge-base figures in chat, edit Mastery Path sources, contribute…",
-    "pushed_at": "2026-12-26T12:26:48Z",
+    "pushed_at": "2026-12-28T03:31:53Z",
     "v": 2
   },
   "HKUDS/Vibe-Trading": {
-    "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting · 3 Algorithmic Trading · 4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank , built with Game-Anything . 📰 News 2026-12-26 📊 24 updates to company research and strategy testing. Compare peers, track revisions to earnings…",
-    "pushed_at": "2026-12-26T12:54:43Z",
+    "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting · 3 Algorithmic Trading · 4 Quantitative Finance Website · Docs · News · Features · Shadow Account · Demo · Quick Start · Examples · API / MCP · Roadmap · Contributors 🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank , built with Game-Anything . 📰 News 2026-12-28 🧠 Quantamental Research — From Investment Ideas to Testable Strategies. 26 updates to quantitative…",
+    "pushed_at": "2026-12-27T17:29:53Z",
     "v": 2
   },
   "Ixiaohuihuihui/Tiny-Defect-Detection-for-PCB": {
@@ -66,7 +66,7 @@
   },
   "K-Dense-AI/scientific-agent-skills": {
     "excerpt": "Scientific Agent Skills 🔔 Claude Scientific Skills is now Scientific Agent Skills. Same skills, broader compatibility — now works with any AI agent that supports the open Agent Skills standard, not just Claude. New: K-Dense BYOK — A free, open-source AI co-scientist that runs on your desktop, powered by Scientific Agent Skills. Bring your own API keys, pick from 40+ models, and get a full research workspace with web search, file handling, 100+ scientific databases, and access to all 177 skills in this repo. Your data stays on your computer, and you can optionally scale to cloud compute via Modal for heavy workloads. Get started here. 🎥 Webinar recording — Getting Started with K-Dense BYOK A…",
-    "pushed_at": "2026-12-21T09:16:34Z",
+    "pushed_at": "2026-12-28T09:16:40Z",
     "v": 2
   },
   "LerSent001/holo-card": {
@@ -101,7 +101,7 @@
   },
   "MisaZhu/ewokos": {
     "excerpt": "EwokOS Language: English 中文 EwokOS is a lightweight microkernel operating system built for edge computing in the AI era, adapted to a wide range of platforms: QEMU, Raspberry Pi families, x86, RISC-V, Qualcomm 8gen3, NVIDIA Jetson Orin Nano, handhelds, and more. EwokOS is not a fork or modification of Linux or any other existing OS — the kernel, user-space services, GUI/window system, and native C library (libewoksys) are all written from scratch for this project; only portable third-party libraries (zlib, wolfssl, FreeType, etc.) and the cross-toolchain runtime are bundled on top. The project combines a small kernel with a large user-space stack — core services, storage, graphics, an…",
-    "pushed_at": "2026-12-27T06:21:47Z",
+    "pushed_at": "2026-12-28T07:18:08Z",
     "v": 2
   },
   "MorvanZhou/agentup": {
@@ -126,7 +126,7 @@
   },
   "OpenByteInc/QuantDinger": {
     "excerpt": "English · 简体中文 · 繁體中文 · 日本語 · Deutsch · Français · Tiếng Việt AI-Powered Quant Trading OS · Open Byte Inc. Research with AI → Build in Python → Backtest → Paper trade → Go live Try QuantDinger · Watch the demo · Quick install Desktop frontend · Mobile frontend · Codex plugin Sponsors Atlas Cloud AI inference sponsor Amazon Web Services Cloud infrastructure sponsor OpenAI Open-source development tooling sponsor NVIDIA Inception Sign up through an exchange referral link for up to 20% back on trading fees Binance · Gate.io · Bitget · Bybit · OKX · HTX Each exchange sets its own rates and eligibility rules. QuantDinger may earn a referral commission. Quick start · Overview · Product tour · AI…",
-    "pushed_at": "2026-12-26T12:50:03Z",
+    "pushed_at": "2026-12-28T09:05:03Z",
     "v": 2
   },
   "RahulShagri/Interactive-Assembly-Line-Balancer": {
@@ -141,7 +141,7 @@
   },
   "SmilingWayne/me": {
     "excerpt": "笑笑的网站 xiaoxiao's website 🇨🇳你好！🇬🇧Hello! 🇫🇷Bonjour! 🇪🇸Hola! 🇷🇺привет! 🇸🇦 مرحباً My name is \"xiaoxiao\" (“笑笑”, Pronounced as \"/ɕjɑʊ˥˩/ /ɕjɑʊ˥˩/\" in IPA. In Mandarin It means \"Smile! 😊\"). You can call me \"Wayne / Winnie\". Welcome to my personal website! Glad to meet you here in cyber world! Hope you also like this place! Feel free to drop by for a cup of coffee ☕️~ Initially, it was built for reading notes and knowledge sharing. Later it evolved into a diversified personal website. Now you can find not only aforementioned contents but self-learning notes, personal thoughts, site-building guidelines and so on. Features, contents update log and bug-fix records can be found in Issues of the repo…",
-    "pushed_at": "2026-12-24T17:32:39Z",
+    "pushed_at": "2026-12-27T13:52:27Z",
     "v": 2
   },
   "SoYuCry/awesome-quant-interview": {
@@ -176,12 +176,12 @@
   },
   "Yuan1z0825/nature-skills": {
     "excerpt": "一句话安装 · 快速开始 · 技能索引 · 社区 · 贡献指南 · 项目网站 · English Nature Skills 让你的 AI Agent 帮你读论文、查文献、画科研图、润色稿件和准备组会汇报。 一句话安装 把下面这句话复制到支持安装 Skills 的 Agent 对话框里，直接发送。 快速开始 安装后，新开一个对话，上传文件或粘贴文本，告诉 Agent 你想得到什么。 任务 发给 Agent 的话 读论文 把这篇 PDF 整理成中英对照的 Markdown，把每张图放在对应的正文旁。 做组会汇报 用这篇论文做一份 10 分钟的中文组会 PPT，保留关键图表并标注出处。 润色英文 润色这段摘要，保留原始数据和结论的语气，逐条解释关键改动。 写论文 根据这些结果和图表起草摘要，标出还需要我补充的信息。 模拟审稿 从审稿人的角度读这篇稿件，列出证据最薄弱的三处，并指出对应的图表或段落。 回复审稿意见 对照审稿意见和修订稿，逐条起草回复，标出尚未解决的问题。 查文献 查找近三年引用这篇论文的研究，列出题目、DOI 和引用它的原因。 画科研图 用这份 CSV 比较各组的分布，标出样本量，并导出可编辑的 SVG。 想指定技能时，可以直接说“请用 nature-reader 读这篇论文”。部分技能需要额外的软件或服务，具体要求见技能索引中的详情页。 网页版 · 在 natureskills.cn 体验论文润色与科研绘图。 查看网页版预览 项目发起人与运营信息 3.1 创始人介绍 大家好，我是 nature-skills…",
-    "pushed_at": "2026-12-25T05:09:54Z",
+    "pushed_at": "2026-12-28T08:40:45Z",
     "v": 2
   },
   "ZhuLinsen/daily_stock_analysis": {
     "excerpt": "📈 股票智能分析系统 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 产品预览 · 功能特性 · 快速开始 · 推送效果 · 文档中心 · 完整指南 简体中文 English 繁體中文 [!TIP] 🔎 不知道选哪只股？ 开源选股 AlphaSift 每日选股+策略跟踪 → 免安装在线看今日选股 💖 赞助商 (Sponsors) 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型，支持大陆正规商务合作。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障 ；单笔充值 US$20 解锁 GPT 0.015x ， US$50 解锁 Claude 0.03x 。 专属链接注册 100+ 模型 $5 包月，Claude 1.9 折、GPT 0.9 折、DeepSeek 5.8 折，首充立减 20%。 专属链接注册 🖥️ 产品预览 点击动图查看完整演示 ✨ 功能特性 能力 覆盖内容 AI 决策报告 核心结论、评分、趋势、买卖点位、风险警报、催化因素、操作检查清单 多市场数据聚合 覆盖 A股、港股、美股、日股、韩股、台股、澳股（ASX）和 ETF，支持行情、K 线、技术指标、新闻、公告、基本面与报告辅助数据；不同市场的数据源和能力边界见 市场支持边界 Web / 桌面工作台…",
-    "pushed_at": "2026-12-27T07:34:33Z",
+    "pushed_at": "2026-12-27T13:33:50Z",
     "v": 2
   },
   "aa1143/NamiGPT": {
@@ -196,7 +196,7 @@
   },
   "alchaincyf/huashu-skills": {
     "excerpt": "huashu-skills · 花叔开源Skills总目录 🌐 官方图文指南 & 安装速查：中文指南 → ｜ English Guide → 动画由 huashu-design skill制作 这里是花叔在GitHub上全部开源Skill的总目录，共58个，分三层收录。全部是标准Agent Skills格式（SKILL.md），Claude Code / Codex / Kimi Code等支持该格式的agent通用。 花叔 AI Native Coder · 独立开发者 · 全网50万+读者 代表作：小猫补光灯（App Store付费榜Top1）·《一本书玩转DeepSeek》· 女娲Skill生态 CCTV《焦点访谈》报道的「手搓经济」代表人物 30秒上手 全景一览 按需求找Skill 旗舰Skills（21个独立仓库） 人物视角Skills（14个独立仓库） 内置Skills（22个，本仓库） 安装指南 保持更新 给AI Agent的协议 这四个不是Skill 30秒上手 最省事的方式：把这句话发给你的AI agent—— 读 的README和skills.json，帮我安装（某个skill / 按我的需求推荐） 自己动手也只要一条命令（独立仓库skill）： 装完重启agent会话即生效。其余安装方式见安装指南。 全景一览 层 数量 是什么 怎么装 旗舰Skills 22 各自深耕一个领域的完整系统，独立仓库 git clone一条命令 人物视角Skills 14 女娲蒸馏的人物思维操作系统，独立仓库 git clone一条命令 内置Skills 22…",
-    "pushed_at": "2026-12-22T09:36:04Z",
+    "pushed_at": "2026-12-28T07:42:39Z",
     "v": 2
   },
   "aldegad/sprite-gen": {
@@ -271,7 +271,7 @@
   },
   "f/prompts.chat": {
     "excerpt": "prompts.chat The world's largest open-source prompt library for AI Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more formerly known as Awesome ChatGPT Prompts 🌐 Browse Prompts • 📖 Read the Book • 📄 View on GitHub • 🚀 Self-Host 🏆 Featured in Forbes · 🎓 Referenced by Harvard , Columbia · 📄 40+ academic citations · ❤️ Most liked dataset on Hugging Face ⭐ 143k+ GitHub stars · 🏅 GitHub Staff Pick · 🚀 First prompt library (Dec 2022) Loved by AI pioneers: Greg Brockman (OpenAI Co-Founder) · Wojciech Zaremba (OpenAI Co-Founder) · Clement Delangue (Hugging Face CEO) · Thomas Dohmke (Former GitHub CEO) What is this? A curated collection of prompts for AI chat models. Originally created for…",
-    "pushed_at": "2026-12-24T07:09:33Z",
+    "pushed_at": "2026-12-28T09:56:51Z",
     "v": 2
   },
   "feiniaoyun/feiniaoyun": {
@@ -296,7 +296,7 @@
   },
   "google/or-tools": {
     "excerpt": "OR-Tools - Google Optimization Tools Google's software suite for combinatorial optimization. About OR-Tools Codemap Installation Quick Start Documentation Contributing License About OR-Tools Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems. The suite contains: Two constraint programming solver (CP* and CP-SAT). Two linear programming solvers (Glop and PDLP). Wrappers around commercial and other open source solvers, including mixed integer solvers (MPSolver and MathOpt). Bin packing, set covering, and knapsack algorithms. Algorithms for the Traveling Salesman Problem and Vehicle Routing Problem…",
-    "pushed_at": "2026-12-24T13:55:36Z",
+    "pushed_at": "2026-12-28T09:43:38Z",
     "v": 2
   },
   "greyhatguy007/Machine-Learning-Specialization-Coursera": {
@@ -311,7 +311,7 @@
   },
   "hiyouga/LlamaFactory": {
     "excerpt": "Used by Amazon, NVIDIA, Aliyun, etc. Check our new open-source project — 🐧 PenguinHarness: Local-first multi-agent app development platform - create, fine-tune, deploy AI apps automatically! Follow us and give us a star ⭐: Supporters ❤️ Warp, the agentic terminal for developers Available for MacOS, Linux, & Windows Easily fine-tune 100+ large language models with zero-code CLI and Web UI 👋 Join our WeChat and NPU user groups. \\ English [中文 \\] Fine-tuning a large language model can be easy as... Start local training: Please refer to usage Start cloud training: Colab (free): PAI-DSW (free trial): AMD GPU Cloud (free credits): Read technical notes: Documentation (WIP): Documentation (AMD GPU)…",
-    "pushed_at": "2026-12-25T03:02:10Z",
+    "pushed_at": "2026-12-28T06:16:54Z",
     "v": 2
   },
   "imraywang/ray-sticker-shop": {
@@ -326,7 +326,7 @@
   },
   "jlcodes99/cockpit-tools": {
     "excerpt": "Cockpit Tools English · Portuguese (BR) · 한국어 · 简体中文 一款通用的 AI IDE 账号管理工具，目前支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。 本工具旨在帮助用户高效管理多个 AI IDE 账号，支持一键切换、配额监控、自动唤醒与应用多开并行运行，助您充分利用不同账号的资源。 功能：一键切号 · 多账号管理 · 应用多开 · 配额监控 · 唤醒任务 · 插件联动 · GitHub Copilot 管理 · Windsurf 管理 · Kiro 管理 · Cursor 管理 · Grok CLI 管理 · CodeBuddy 管理 · CodeBuddy CN 管理 · Qoder / Qoder CN 管理 · Trae 套件管理 · Zed 管理 · ZCode 管理 WorkBuddy AI 国际版（macOS、Windows）：支持浏览器授权、本机或 JSON 导入、积分余额和桌面客户端切号。 Gemini 桌面版（仅 macOS）支持账号授权、额度和 AI 点数查询、切号和启动，以及账号备注的 JSON 导入和导出。 T3…",
-    "pushed_at": "2026-12-25T15:15:17Z",
+    "pushed_at": "2026-12-28T03:31:48Z",
     "v": 2
   },
   "kevin-wayne/algs4": {
@@ -341,7 +341,7 @@
   },
   "lbjlaq/Antigravity-Manager": {
     "excerpt": "Antigravity Tools A local desktop manager and API gateway for Antigravity accounts. Antigravity Tools Manage accounts, route requests, and connect AI clients through one local gateway. What it does • Screenshots • Architecture • Installation • Integration 简体中文 Antigravity Tools is a desktop app for managing Antigravity accounts and a local gateway for AI clients. It brings account status, quota-aware routing, protocol compatibility, and request monitoring into one place. Run it on your desktop, or use its headless deployment options on a server. Use an existing account pool with compatible OpenAI, Anthropic, Gemini, and agent clients. The gateway translates supported client requests into…",
-    "pushed_at": "2026-12-27T04:48:07Z",
+    "pushed_at": "2026-12-27T19:18:15Z",
     "v": 2
   },
   "lemomo-ai/lemo-opuscar": {
@@ -361,7 +361,7 @@
   },
   "morluto/rea": {
     "excerpt": "REA: Reverse Engineer Anything See a feature you like. Understand how it works, down to the binary level. Ask your coding agent about an app, a game or a website. REA lets it look inside, explain how a feature works, show the evidence, and build a version for your project. English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română · Български · हिन्दी · Nederlands · বাংলা REA opening a real program in Hopper for an agent. The answer comes with the instructions behind it. What REA does REA lets your coding agent…",
-    "pushed_at": "2026-12-27T09:01:53Z",
+    "pushed_at": "2026-12-28T09:54:34Z",
     "v": 2
   },
   "mumdark/nature-review-studio": {
@@ -386,12 +386,12 @@
   },
   "openclaw/openclaw": {
     "excerpt": "OpenClaw 🦞 — Your assistant, on your devices, in your chats OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference. Yours, with no catch. State, memory, and credentials live on your hardware. Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else. Your prompts go to the model provider and chat platforms you configure, plus any…",
-    "pushed_at": "2026-12-27T09:00:59Z",
+    "pushed_at": "2026-12-28T09:58:41Z",
     "v": 2
   },
   "opendatalab/MinerU": {
     "excerpt": "name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. Make complex documents AI-ready English · 简体中文 Docs · Quick Start Papers MinerU · MinerU 2.5 · MinerU 2.5 Pro Community Discord · WeChat Overview Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try the web demo or run MinerU locally. MinerU 4.5 Broader real-world coverage with stable accuracy: Supports ultra-tall, ultra-wide, and foldout documents, and…",
-    "pushed_at": "2026-12-27T08:47:42Z",
+    "pushed_at": "2026-12-28T09:23:49Z",
     "v": 2
   },
   "qwdwqfwq/topconf-paper-figure-gallery": {
@@ -406,7 +406,7 @@
   },
   "scipopt/PySCIPOpt": {
     "excerpt": "PySCIPOpt This project provides an interface from Python to the SCIP Optimization Suite. Starting from v8.0.3, SCIP uses the Apache2.0 license. If you plan to use an earlier version of SCIP, please review SCIP's license restrictions. Documentation Please consult the online documentation or use the help() function directly in Python or ? in IPython/Jupyter. The old documentation, which we are in the process of migrating from, is still more complete w.r.t. the API, and can be found here See CHANGELOG.md for added, removed or fixed functionality. Installation The recommended installation method is via PyPI: To avoid interfering with system packages, it's best to use a virtual environment…",
-    "pushed_at": "2026-12-26T01:10:13Z",
+    "pushed_at": "2026-12-27T23:24:57Z",
     "v": 2
   },
   "tanweai/pua": {
@@ -426,7 +426,7 @@
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
     "excerpt": "Auto-claude-code-research-in-sleep (ARIS ⚔️🌙) · · · · · · · · 💬 Join Community · 🌱 *ARIS is a methodology, not a platform. What matters is the research workflow — take it wherever you go.* 💡 *Use ARIS as a skill-based workflow in Claude Code / Codex CLI / Cursor / Trae / Antigravity / GitHub Copilot CLI / OpenClaw / DeepSeek Harness — enjoy any way you like!* *The executor drives, an independent model (Codex MCP by default) reviews. Alternative model combinations, including ModelScope-hosted models, need no Claude or OpenAI API.* 📦 *Those are the skills installed directly. Want it in one command? ARIS also ships as a standalone CLI and as plugins:* · · · 🌿 EasyARIS by @Ferry1231 brings…",
-    "pushed_at": "2026-12-24T10:10:42Z",
+    "pushed_at": "2026-12-28T09:51:45Z",
     "v": 2
   },
   "wesm/pydata-book": {
@@ -441,7 +441,7 @@
   },
   "wrong-nebula/sculta": {
     "excerpt": "Sculta A compact pure-Rust headless 3D polyhedral modeling engine built for AI agents — native CLI, ~2.96 MB WASM, and 4-tool MCP server. Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language (Sculta-Pipe), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer. Metric Stock Headless Blender 5.3 (bpy) Sculta Improvement Cold-Start Eval + GLB Export 1,306.8 ms 15.3 ms 8-model suite (3.9 ms batch flange) ~77×–89× faster Completion…",
-    "pushed_at": "2026-12-27T08:44:04Z",
+    "pushed_at": "2026-12-28T04:42:27Z",
     "v": 2
   },
   "wurmen/Genetic-Algorithm-for-Job-Shop-Scheduling-and-NSGA-II": {
@@ -451,12 +451,12 @@
   },
   "wynter-yaxley/atrium-desktop": {
     "excerpt": "Atrium Desktop Windows 桌面增强软件 任务栏、搜索、窗口管理、控制中心和小组件，重新做成一个整体。 用法还是你熟悉的 Windows，只是更顺手，也更好看。 下载 · 上手前须知 · 功能 · 开始使用 · 常见问题 · English 设计规范 · Design Guidelines · 控件库 · Control Library · 图标库 · Icon Library 一个整体 Windows 的桌面是几代设计叠起来的：任务栏、托盘、开始菜单、通知、快捷设置，各有各的圆角、字号和动画。Atrium 把每天看到、用到的这一层重新做了一遍，用法照旧。 用法不变：固定应用、切换窗口、右键菜单、把文件拖到应用图标上打开，都和原来一样。 少走几步：全盘搜索、窗口预览、剪贴板历史、文件中转、逐个应用调音量，都在手边。 按需打开：任务栏、菜单栏、小组件、台前调度和侧边栏可以分别打开，只用其中一个也行。 一套设计语言：栏、面板、菜单和小组件用同一种玻璃，圆角、间距、字体和动画遵循同一套规则。 多语言：简体中文、English、Русский、Türkçe，或跟随 Windows，在设置中心的“系统 → 语言”里切换。文案在 locales/ 下，每门语言一个 JSON 文件，没有翻译的词条回退英文。 上手前须知 能还原：退出后，Windows 自己的任务栏会回来。卸载时会移除程序和开机启动项，个人设置和小组件布局会保留。 不动系统文件：和 WacOS、TranslucentTB、Seelen UI 等常用的美化软件不同，Atrium 完全不向系统注入任何…",
-    "pushed_at": "2026-12-26T12:27:05Z",
+    "pushed_at": "2026-12-28T08:02:09Z",
     "v": 2
   },
   "yilewang/llm-for-zotero": {
     "excerpt": "LLM-for-Zotero: A Research Agent System for your Zotero Library LLM-for-Zotero brings Large Language Models into the Zotero reader, so you can ask questions, summarize papers, inspect figures, compare sources, and save notes without leaving your library. It works with standard API providers, local OpenAI-compatible models, WebChat, Codex App-Server, and Claude Code. website: LLM-for-Zotero Documentation: Chinese Demo Video At a Glance Quick Start What's New Configuration Demos File-Based Notes Agent Mode Skills General Web Search WebChat Setup Codex Setup Claude Code Setup MinerU PDF Parsing Privacy and Data Flow Roadmap FAQ Contributing Community Plugins At a Glance Chat with the current…",
-    "pushed_at": "2026-12-26T11:53:19Z",
+    "pushed_at": "2026-12-27T18:03:05Z",
     "v": 2
   },
   "yrui-cmd/cell_su7": {
