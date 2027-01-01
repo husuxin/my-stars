@@ -5,7 +5,7 @@
 > 把 star 过的项目整理成可检索的索引，每天自动同步。
 >
 > 自动整理自 [@husuxin 的 Stars](https://github.com/husuxin?tab=stars)，共 **97** 个仓库 · **19** 种语言 · 累计 **★ 3.5M**
-> 上次同步：**2026-12-31 17:38**（UTC+8，每天自动更新）
+> 上次同步：**2027-01-01 17:56**（UTC+8，每天自动更新）
 
 [GitHub Stars](https://github.com/husuxin?tab=stars) · [🔍 在线搜索](https://husuxin.github.io/my-stars/) · [🛠️ 维护说明](#maintenance)
 
@@ -22,12 +22,12 @@
 - [**bojieli/ai-infra-book**](https://github.com/bojieli/ai-infra-book) — 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验 · `Python` · ★ 9.2k · 2026-12-16
 - [**manyouma/RobotIntelli_sztu**](https://github.com/manyouma/RobotIntelli_sztu) — `Jupyter Notebook` · ★ 33 · 2026-12-16
 - [**wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes**](https://github.com/wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes) — 《强化学习中的数学原理》笔记-个人学习的思考和补充 · `HTML` · ★ 132 · 2026-12-16
-- [**morluto/rea**](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools · `TypeScript` · ★ 518k · 2026-12-16
+- [**morluto/rea**](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools · `TypeScript` · ★ 519k · 2026-12-16
 - [**MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning**](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) — This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." · `MATLAB` · ★ 19k · 2026-12-14
 - [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · `Rust` · ★ 43k · 2026-12-13
 - [**google-gemini/demolab**](https://github.com/google-gemini/demolab) — Skills, prompts, and scripts used to build and reproduce Gemini model demos · `JavaScript` · ★ 12k · 2026-12-10
 - [**LerSent001/holo-card**](https://github.com/LerSent001/holo-card) — A Codex skill for layered holographic cards with parallax, contour glow, and an optional API workflow · `JavaScript` · ★ 366 · 2026-12-10
-- [**opendatalab/MinerU**](https://github.com/opendatalab/MinerU) — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. · `Python` · ★ 90k · 2026-12-10
+- [**opendatalab/MinerU**](https://github.com/opendatalab/MinerU) — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. · `Python` · ★ 91k · 2026-12-10
 - [**wanshuiyin/Auto-claude-code-research-in-sleep**](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) — 📝 搭建自动科研流程时，参考它怎样安排不同模型交叉评审同一份研究方案。 · ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment… · `Python` · ★ 22k · 2026-12-08
 - [**MisaZhu/ewokos**](https://github.com/MisaZhu/ewokos) — A microkernel os for edge computing and AI, well ported on many platforms · `C` · ★ 4.6k · 2026-12-05
 - [**alibaba/clusterdata**](https://github.com/alibaba/clusterdata) — 📝 研究集群调度时，从阿里生产集群的公开轨迹里找工作负载数据。 · cluster data collected from production clusters in Alibaba for cluster management research · `Jupyter Notebook` · ★ 2.3k · 2026-12-02
@@ -37,12 +37,12 @@
 
 > 从至少半年前收藏的项目里随机挑几个，每次同步换一批，帮你想起它们。
 
-- [**Aihong-Sun/MOEA-D-and-NSGA--for-FJSP**](https://github.com/Aihong-Sun/MOEA-D-and-NSGA--for-FJSP) — 📝 MOEA/D + NSGA-II 解多目标柔性车间调度 · this repo has use MOEA/D and NSGA-Ⅱ to solve multi-objective FJSP problem · `Python` · ★ 74 · 2025-04-04
-- [**029danio/fly**](https://github.com/029danio/fly) — 📝 机场推荐与节点评测，纯信息页，不是代码 · 机场推荐2026｜稳定高速翻墙机场VPN推荐，机场节点评测，每月更新 · `HTML` · ★ 3.9k · 2026-06-08
+- [**JKZuo/Awesome-Travel-Time-Estimation-TTE-ETA**](https://github.com/JKZuo/Awesome-Travel-Time-Estimation-TTE-ETA) — 📝 行程时间与到达时间预测的论文清单 · A curated list/survey of/on Deep learning for Travel-Time-Estimation (TTE) &amp; Estimated Time of Arrival (ETA) · ★ 115 · 2025-03-28
 - [**datawhalechina/whale-quant**](https://github.com/datawhalechina/whale-quant) — 📝 量化金融开源课程，Python 量化入门 · 本项目为量化开源课程，可以帮助人们快速掌握量化金融知识以及使用Python进行量化开发的能力。 · `Jupyter Notebook` · ★ 3k · 2026-02-14
-- [**SylvanasSun/algs4-study**](https://github.com/SylvanasSun/algs4-study) — 📝 《算法》第四版学习笔记与代码 · algorithms4 book study. · `Java` · ★ 7 · 2026-01-02
-- [**JKZuo/Diff-DGMN**](https://github.com/JKZuo/Diff-DGMN) — 📝 扩散模型 + 双图注意力的 POI 推荐 · Diff-DGMN: A Diffusion-based Dual Graph Multi-attention Network for POI Recommendation · `Python` · ★ 152 · 2025-03-28
-- [**SoYuCry/awesome-quant-interview**](https://github.com/SoYuCry/awesome-quant-interview) — 📝 量化面试八股与高频考点整理 · 量化金融八股文 | 55道高频考点 × 详细解答 | 数学统计 · Python/C++ · 因子与Alpha策略 · 机器学习/深度学习 | 面试 + 学习两用指南 · ★ 965 · 2026-06-16
+- [**521xueweihan/HelloGitHub**](https://github.com/521xueweihan/HelloGitHub) — 📝 每月一期的开源项目月刊，适合找入门项目 · :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub. · `Python` · ★ 200k · 2025-03-28
+- [**MetaCubeX/ClashMetaForAndroid**](https://github.com/MetaCubeX/ClashMetaForAndroid) — 📝 Android 上基于规则的代理客户端 · A rule-based tunnel for Android. · `Kotlin` · ★ 53k · 2025-10-05
+- [**RahulShagri/Interactive-Assembly-Line-Balancer**](https://github.com/RahulShagri/Interactive-Assembly-Line-Balancer) — 📝 装配线平衡的 Python GUI 小工具 · A python based GUI to solve simple assembly line balancing problems quickly. · `Python` · ★ 39 · 2025-05-18
+- [**vercel-labs/skills**](https://github.com/vercel-labs/skills) — 📝 npx skills：安装和管理 Agent 技能包的命令行工具 · The open agent skills tool - npx skills · `TypeScript` · ★ 46k · 2026-06-03
 
 ## 🧭 分类索引
 
@@ -66,7 +66,7 @@
 <a name="cat-ai"></a>
 ## 🤖 AI / LLM / Agent · 37
 
-- [**morluto/rea**](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools · `TypeScript` · ★ 518k · 2026-12-16
+- [**morluto/rea**](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools · `TypeScript` · ★ 519k · 2026-12-16
 - [**openclaw/openclaw**](https://github.com/openclaw/openclaw) — 📝 自托管 AI 助手，一个网关接入多种聊天工具 · The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 · `TypeScript` · ★ 397k · 2026-03-13
 - [**anthropics/skills**](https://github.com/anthropics/skills) — 📝 Anthropic 官方 Skills 示例，写自定义技能先看这里 · Public repository for Agent Skills · `Python` · ★ 214k · 2026-06-03
 - [**f/prompts.chat**](https://github.com/f/prompts.chat) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete… · `MDX` · ★ 182k · 2026-11-27
@@ -81,10 +81,10 @@
 - [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · `Rust` · ★ 43k · 2026-12-13
 - [**openai/gym**](https://github.com/openai/gym) 🗄️ — 📝 强化学习环境标准接口，老牌但经典 · A toolkit for developing and comparing reinforcement learning algorithms. · `Python` · ★ 37k · 2025-06-28
 - [**lemomo-ai/lemo-opuscar**](https://github.com/lemomo-ai/lemo-opuscar) — A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by… · `JavaScript` · ★ 35k · 2026-11-28
-- [**openai/skills**](https://github.com/openai/skills) — 📝 Codex 官方技能目录，参考技能组织方式 · Skills Catalog for Codex · `Python` · ★ 31k · 2026-06-03
+- [**openai/skills**](https://github.com/openai/skills) 🗄️ — 📝 Codex 官方技能目录，参考技能组织方式 · Skills Catalog for Codex · `Python` · ★ 31k · 2026-06-03
 - [**datawhalechina/pumpkin-book**](https://github.com/datawhalechina/pumpkin-book) — 📝 南瓜书，西瓜书里难懂公式的逐条推导 · 南瓜书：《机器学习》（西瓜书）公式详解 · ★ 26k · 2026-11-04
 - [**jlcodes99/cockpit-tools**](https://github.com/jlcodes99/cockpit-tools) — 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE… · `Rust` · ★ 23k · 2026-11-26
-- [**openai/math**](https://github.com/openai/math) — `Lean` · ★ 22k · 2026-11-25
+- [**openai/math**](https://github.com/openai/math) — `Lean` · ★ 23k · 2026-11-25
 - [**wanshuiyin/Auto-claude-code-research-in-sleep**](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) — 📝 搭建自动科研流程时，参考它怎样安排不同模型交叉评审同一份研究方案。 · ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment… · `Python` · ★ 22k · 2026-12-08
 - [**tanweai/pua**](https://github.com/tanweai/pua) — 📝 高压式 Agent 提示词，用 PUA 语气催模型干活 · 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。 一个agent使用的高能动性的skill。 Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang… · `Python` · ★ 20k · 2026-03-13
 - [**MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning**](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) — This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." · `MATLAB` · ★ 19k · 2026-12-14
@@ -97,7 +97,7 @@
 - [**fengyiqicoder/awesome-fable-5.2**](https://github.com/fengyiqicoder/awesome-fable-5.2) — Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF… · ★ 2.8k · 2026-11-27
 - [**alchaincyf/huashu-skills**](https://github.com/alchaincyf/huashu-skills) — 📝 花叔的 Agent Skills 合集，中文技能包参考 · 花叔全部开源 Agent Skills 总目录：16 旗舰 + 14 人物视角 + 22 内置共 52 个 skill，分层分类 + AI Agent 安装协议 + 机器可读 skills.json + 更新检查机制 · `Python` · ★ 2.5k · 2026-10-14
 - [**datawhalechina/machine-learning-toy-code**](https://github.com/datawhalechina/machine-learning-toy-code) 🗄️ — 📝 西瓜书配套代码，公式和实现对照看 · 《机器学习》（西瓜书）代码实战 · `Jupyter Notebook` · ★ 1.1k · 2026-11-04
-- [**Xiaoc7r/DOVideo-AI**](https://github.com/Xiaoc7r/DOVideo-AI) — 📝 长视频理解 Video Agent 平台，视频 RAG 参考 · A video agent platform for understanding long-form videos. · `Java` · ★ 679 · 2026-10-28
+- [**Xiaoc7r/DOVideo-AI**](https://github.com/Xiaoc7r/DOVideo-AI) — 📝 长视频理解 Video Agent 平台，视频 RAG 参考 · A video agent platform for understanding long-form videos. · `Java` · ★ 683 · 2026-10-28
 - [**imraywang/ray-sticker-shop**](https://github.com/imraywang/ray-sticker-shop) — 一张照片或角色图，生成一整套形象一致的动态表情包和微信投稿素材（Claude Code / Codex skill） · `Python` · ★ 564 · 2026-11-05
 - [**aa1143/NamiGPT**](https://github.com/aa1143/NamiGPT) — 📝 从零手写 GPT-2 的中文教程，看底层实现 · 零基础入门大模型（LLM）的基础教程：从零手写 GPT-2，一行行看懂大模型是怎么工作的 | Build GPT-2 from scratch in PyTorch, step by step · `Python` · ★ 396 · 2026-10-28
 - [**NineAbyss/OR-License**](https://github.com/NineAbyss/OR-License) — 📝 评估运筹建模智能体时，用这里的业务问答任务检验模型能否给出可行解。 · Can LLM agents do the work of an operations research practitioner, without an expert reformulating the problem first? · `Python` · ★ 193 · 2026-11-29
@@ -146,7 +146,7 @@
 - [**sherlock-project/sherlock**](https://github.com/sherlock-project/sherlock) — Hunt down social media accounts by username across social networks · `Python` · ★ 125k · 2026-11-06
 - [**boyu-ai/Hands-on-RL**](https://github.com/boyu-ai/Hands-on-RL) — https://hrl.boyuai.com/ · `Jupyter Notebook` · ★ 5.2k · 2026-12-21
 - [**LerSent001/holo-card**](https://github.com/LerSent001/holo-card) — A Codex skill for layered holographic cards with parallax, contour glow, and an optional API workflow · `JavaScript` · ★ 366 · 2026-12-10
-- [**AlephAITech/DoubaoWorkGuide**](https://github.com/AlephAITech/DoubaoWorkGuide) — 📝 豆包工作流中文指南，Skills、连接器、多 Agent 示例 · 豆包工作系统化中文实践指南：教程、真实任务、Skills、连接器、自动化与多 Agent 工作流。 · `JavaScript` · ★ 309 · 2026-09-01
+- [**AlephAITech/DoubaoWorkGuide**](https://github.com/AlephAITech/DoubaoWorkGuide) — 📝 豆包工作流中文指南，Skills、连接器、多 Agent 示例 · 豆包工作系统化中文实践指南：教程、真实任务、Skills、连接器、自动化与多 Agent 工作流。 · `JavaScript` · ★ 310 · 2026-09-01
 - [**enginefuture/mac-gaming-uncle**](https://github.com/enginefuture/mac-gaming-uncle) — 📝 在 Mac 上跑 Windows 游戏的非商业工具 · Mac Gaming Uncle — a permanently noncommercial project making Windows gaming on Mac as simple as SteamOS. · `Swift` · ★ 46 · 2026-09-07
 
 <a name="cat-infra"></a>
@@ -164,14 +164,14 @@
 <a name="cat-writing"></a>
 ## ✍️ 写作 / 知识管理 · 2
 
-- [**opendatalab/MinerU**](https://github.com/opendatalab/MinerU) — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. · `Python` · ★ 90k · 2026-12-10
+- [**opendatalab/MinerU**](https://github.com/opendatalab/MinerU) — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. · `Python` · ★ 91k · 2026-12-10
 - [**wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes**](https://github.com/wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes) — 《强化学习中的数学原理》笔记-个人学习的思考和补充 · `HTML` · ★ 132 · 2026-12-16
 
 <a name="cat-design"></a>
 ## 🎨 设计 / 创意 · 2
 
-- [**guanmo-ai/ui-moments**](https://github.com/guanmo-ai/ui-moments) — A hands-on gallery of interactive UI and motion · `JavaScript` · ★ 829 · 2026-11-27
-- [**yrui-cmd/cell_su7**](https://github.com/yrui-cmd/cell_su7) — Original image to editable PowerPoint or Adobe Illustrator, with remaining-credit display. · `Python` · ★ 692 · 2026-11-27
+- [**guanmo-ai/ui-moments**](https://github.com/guanmo-ai/ui-moments) — A hands-on gallery of interactive UI and motion · `JavaScript` · ★ 835 · 2026-11-27
+- [**yrui-cmd/cell_su7**](https://github.com/yrui-cmd/cell_su7) — Original image to editable PowerPoint or Adobe Illustrator, with remaining-credit display. · `Python` · ★ 694 · 2026-11-27
 
 <a name="cat-learning"></a>
 ## 📚 学习资源 / Awesome · 7
@@ -187,7 +187,7 @@
 <a name="cat-game"></a>
 ## 🎮 游戏 / 趣味 · 1
 
-- [**aldegad/sprite-gen**](https://github.com/aldegad/sprite-gen) — Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill. · `Python` · ★ 4.9k · 2026-11-05
+- [**aldegad/sprite-gen**](https://github.com/aldegad/sprite-gen) — Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill. · `Python` · ★ 5k · 2026-11-05
 
 <a name="lang-jupyter-notebook"></a>
 ## 📓 Jupyter Notebook · 3
@@ -211,7 +211,7 @@
 
 - [**Yuan1z0825/nature-skills**](https://github.com/Yuan1z0825/nature-skills) — 📝 偏 Nature 风格的学术表达与科研绘图 Skill · 符合nature论文学术表达和科研绘图的Skill · `Python` · ★ 59k · 2026-09-15
 - [**WoYun520/gif-factory**](https://github.com/WoYun520/gif-factory) — GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。 · `Python` · ★ 2.3k · 2026-11-05
-- [**EvoScientist/EvoSkills**](https://github.com/EvoScientist/EvoSkills) — 📝 EvoScientist 的可安装技能包，科研 Agent 扩展 · 🧬 Extend EvoScientist with Installable Skill &amp; Knowledge Packs · `Python` · ★ 499 · 2026-10-02
+- [**EvoScientist/EvoSkills**](https://github.com/EvoScientist/EvoSkills) — 📝 EvoScientist 的可安装技能包，科研 Agent 扩展 · 🧬 Extend EvoScientist with Installable Skill &amp; Knowledge Packs · `Python` · ★ 497 · 2026-10-02
 - [**jiarui-liu/IdeaScientist**](https://github.com/jiarui-liu/IdeaScientist) — 📝 多 Agent 科研选题：找 gap、迁移机制、写报告 · `Python` · ★ 376 · 2026-10-13
 - [**mumdark/nature-review-studio**](https://github.com/mumdark/nature-review-studio) — `Python` · ★ 302 · 2026-11-18
 - [**RahulShagri/Interactive-Assembly-Line-Balancer**](https://github.com/RahulShagri/Interactive-Assembly-Line-Balancer) — 📝 装配线平衡的 Python GUI 小工具 · A python based GUI to solve simple assembly line balancing problems quickly. · `Python` · ★ 39 · 2025-05-18
@@ -227,7 +227,7 @@
 ## 📈 统计
 
 - 语言分布：`Python` 39 · `Jupyter Notebook` 12 · `JavaScript` 5 · `TypeScript` 5 · `C++` 4 · `HTML` 4 · `Java` 4 · `Rust` 3 · `Markdown` 2 · `C` 1
-- 已归档仓库：3 个（仍保留在列表中，标注 🗄️）
+- 已归档仓库：4 个（仍保留在列表中，标注 🗄️）
 - 最早收藏：2025-03-28
 
 <a name="maintenance"></a>
